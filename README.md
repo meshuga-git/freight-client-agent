@@ -1,4 +1,4 @@
-# Meridian Freight Document Validation Agent v0.2
+# Meridian Freight Document Validation Agent
 
 A **local, synthetic-only** freight-review prototype for a fictional forwarder. US domestic trucking is the default; explicit international-road, sea and air profiles keep mode-specific checks separate. The workflow is PDF → evidence-linked extraction → deterministic validation → reviewer → confirmed export.
 
@@ -100,7 +100,7 @@ The basic folder importer uses the default domestic profile; use the API/UI for 
 
 ## Validation and advisory limits
 
-R01–R16 are deterministic functions with configurable thresholds and applicability. A repeated seal or shipping-mark discrepancy (R16) now requires review as a Major finding, rather than reaching confirmation as a Minor finding. Required documents, consignee, package counts, weights, line quantities, money/currency, dates and duplicates are checked. Container check digits and port checks apply only to appropriate modes. Domestic trucking does not require an Incoterm by default.
+R01–R16 are deterministic functions with configurable thresholds and applicability. A repeated seal or shipping-mark discrepancy (R16) requires review as a Major finding, rather than reaching confirmation as a Minor finding. Required documents, consignee, package counts, weights, line quantities, money/currency, dates and duplicates are checked. Container check digits and port checks apply only to appropriate modes. Domestic trucking does not require an Incoterm by default.
 
 Reference data is intentionally a **subset**, not a licensed or complete regulatory database. Unknown-to-subset does not mean legally invalid. Dangerous-goods keywords, HS plausibility, Incoterm charge heuristics and lexical description similarity are advisory signals. CIF/FOB examples are not universal rules about how an invoice must display charges. A lexical description comparator is not claimed to provide general semantic understanding.
 
@@ -120,7 +120,7 @@ The corpus has a stable 60/20 dev/held-out split, three synthetic layouts, delib
 
 ## Measured local results
 
-See the [v0.2 release acceptance report](reports/v2/RELEASE-ACCEPTANCE.md) for the old 20-case regression set, development diagnostics, a newly generated 80-pack US domestic family, and the checksum reproducer. The old `reports/heldout.*` and `reports/dev.*` are explicitly v0.1 history. OCR results and review routing are scored separately. These results do not establish deployment readiness.
+See the [release acceptance report](reports/RELEASE-ACCEPTANCE.md) for a 20-case regression set, development diagnostics, an 80-pack US domestic family, and the checksum reproducer. The old `reports/heldout.*` and `reports/dev.*` are explicitly v0.1 history. OCR results and review routing are scored separately. These results do not establish deployment readiness.
 
 Streamlit AppTest exercises create, generated-PDF intake, processing, source/evidence rendering, field acceptance, confirmation and export through the real FastAPI app. A Chromium screenshot was attempted but browser OS socket restrictions prevented startup; an escalation attempt also failed in environment setup. No browser screenshot or visual pixel-level sign-off is claimed.
 
