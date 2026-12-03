@@ -1,0 +1,2588 @@
+{
+  "version": 1,
+  "seed": 42,
+  "synthetic_only": true,
+  "ground_truth_policy": "Evaluator only; never passed to extractor",
+  "packs": [
+    {
+      "id": "pack-001",
+      "split": "dev",
+      "seed": 42,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-001",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "b569b8980c94e5b3e9a82c79ce377b3879731db0d5f93fc26c88e50061012199",
+        "invoice.pdf": "3fe2f89b599220124d6a1bac2ca6296dca26e2d9cf593c4908666c8c02e57867",
+        "packing_list.pdf": "7b3e53ce65e08afd559228961933f07b33ad3a44021370ec77b55689bf2f6fa0",
+        "certificate_of_origin.pdf": "ac618f4fd361bb05988bb503260699a20981beb62be3e3287fb0812f8717779a"
+      }
+    },
+    {
+      "id": "pack-002",
+      "split": "dev",
+      "seed": 43,
+      "clean": false,
+      "seeded_errors": [
+        "R03",
+        "R07"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-002",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "b762d92e56033b037e8c1fde3d1a24c7c1758090fdcd2a0dc35ca64bb34808c7",
+        "invoice.pdf": "15a4f5cf2530faa3c09068087ecc281852f0c8ff186d670a02db99d3daf2d504",
+        "packing_list.pdf": "5e339041540fee35903140cf005f0602d1f7463f1eb69ca8bbb60ddfdb11837e",
+        "certificate_of_origin.pdf": "268279d9ee4effeae26ed0bcd6cb9149ba44509d9b3c9c8e1b658d3f39ffc469"
+      }
+    },
+    {
+      "id": "pack-003",
+      "split": "dev",
+      "seed": 44,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": true,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-003",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "fba8bd574096891658148a7d993919e6defe0c31404dca9a4f9ff11701ee23cd",
+        "invoice.pdf": "9ef3ca22a0897a3f239082e24a02bf6a81f03acbbe6d7b15e7183223e9d2b30b",
+        "packing_list.pdf": "1891d8a658014a18c82beb3e448b4ed9a1d337cd24b82dd2eb66a48978bc5c9f",
+        "certificate_of_origin.pdf": "ffade6e91ed722a392b0893d3b25a40342419e0cf47fc74d0d546eb6fcdfcb42"
+      }
+    },
+    {
+      "id": "pack-004",
+      "split": "dev",
+      "seed": 45,
+      "clean": false,
+      "seeded_errors": [
+        "R07"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-004",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "00d5eebde9c2dd90ee0b881797ee9dae4862daf23e27ae6716dda7f4e4149796",
+        "invoice.pdf": "c250bdfa12f39fc16da98b4a208844d2ba78d71534fbe37d00e37f7e2e59bef5",
+        "packing_list.pdf": "b80a399dcdbefaa1ddf9dcf21147d0ad8d5d4baa5e4630cc8ab11c616171e7de",
+        "certificate_of_origin.pdf": "e11dfa3ca4316adb21f60cb105b6191136b5649565d817e9bb32cb7fd85d3a29"
+      }
+    },
+    {
+      "id": "pack-005",
+      "split": "dev",
+      "seed": 46,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-005",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "ed42d8c55abdb9d34b4e20e51359fb9b136b2469e8d00b45b5dbcdab112408ad",
+        "invoice.pdf": "11a1b6bf7278dcaa68bf10941978f07155a76bf014c32d28ae726dba732c25ec",
+        "packing_list.pdf": "81f5617467b39ab0ebd687a63d53321c9c40bfdeaa2dbe481b74d32785fb2b3c",
+        "certificate_of_origin.pdf": "6a214c9743a2d87c844e3e49008f49f02576fda0b773fd8f6e8bc52a09004327"
+      }
+    },
+    {
+      "id": "pack-006",
+      "split": "dev",
+      "seed": 47,
+      "clean": false,
+      "seeded_errors": [
+        "R01",
+        "R05",
+        "R13"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-006",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "be91592ed38e821b86c6501721d8097d059d4987e00509bf7defd4f37a266539",
+        "invoice.pdf": "c7b3b03bf65f2fcc1771e2a875a32fe4392cf05dd0dee85a6c1d718697afe1a0",
+        "certificate_of_origin.pdf": "7a26d242bb538487a96048e91982743612ad0d4f7137d34b51fe8837011db0b7"
+      }
+    },
+    {
+      "id": "pack-007",
+      "split": "dev",
+      "seed": 48,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-007",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "c733221dee604f1bf55d3728c5119abe1e44009eb820b467cebdc15fe4731fe3",
+        "invoice.pdf": "862c9c4502d079a2fcb80ce37241e2a367989acff76dc3b017995ca108ac8114",
+        "packing_list.pdf": "a9f2645f1207271fa92f56ced819f76617af7dde3bcd5977ba208866cfcbce2e",
+        "certificate_of_origin.pdf": "ef2b1b015b0519706e3bba52243d33a746e8ebe51e0c69445076596a56fab118"
+      }
+    },
+    {
+      "id": "pack-008",
+      "split": "dev",
+      "seed": 49,
+      "clean": false,
+      "seeded_errors": [
+        "R01",
+        "R13"
+      ],
+      "scan": true,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-008",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "a81829a695d7a7f57d1f3f52eaef799f405465038bac31d4d44c05f74f2432eb",
+        "invoice.pdf": "5cfb8b2c1b3b6a2026c8b7b4968e511c7b4ae61bea62202218edfd5c7cd38da0",
+        "certificate_of_origin.pdf": "bde88b2de0df9c9bcd9d40f650aa6e88560dcf83ac1d1cd6056b5451ec9a206d"
+      }
+    },
+    {
+      "id": "pack-009",
+      "split": "dev",
+      "seed": 50,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "air_waybill.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-009",
+        "mode": "air",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "air_waybill.pdf": "9fb77229d382abca2e5fd2f90165e8861fd8e884a55160edb6e02ff14dd30610",
+        "invoice.pdf": "2d789c0965892017213169ada4ecd6e23e0fafc86ec7470806140e340347625e",
+        "packing_list.pdf": "e8b43fbe52160a3c1e31b0aad789cda77bdae5a97ede191f18b996a75cd070ea",
+        "certificate_of_origin.pdf": "4165168ba6afe6314cd6c166c99d907027ecc179edeee4c33607f3f30d1ce4eb"
+      }
+    },
+    {
+      "id": "pack-010",
+      "split": "dev",
+      "seed": 51,
+      "clean": false,
+      "seeded_errors": [
+        "R13"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-010",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "9af0d93cf2aa44eabd13db5242aadcd42751a2daaa4018b493fdac55e534b95c",
+        "invoice.pdf": "a81cde5649de2604ea820c6bd9966dee29822b300ef45bd1bb6def5645c42c77",
+        "packing_list.pdf": "c835f65506d317d561121d5e7e1cbe3de71151488f385d1f7f717416dd8b3268",
+        "certificate_of_origin.pdf": "e19b3273f8efecf3bd5d1a225e46a40795b9c4edde860ef8549073a2681f5fd0"
+      }
+    },
+    {
+      "id": "pack-011",
+      "split": "dev",
+      "seed": 52,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-011",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "7844d121231b6cb9f53b13a0727680ec8d320b56700b85f7cea0c344659e96e0",
+        "invoice.pdf": "2c4cba70b8303aac42188933dfada8966a041345bfd4e6c83ad5af65c7d4980a",
+        "packing_list.pdf": "86d87e02feee643e0a64d892795693dc2642df56a32bb7f2419f1e77a053d606",
+        "certificate_of_origin.pdf": "f729d05885a1337e570edc5703b8866b79af3d47b3fd790f620f4c06d045b8e4"
+      }
+    },
+    {
+      "id": "pack-012",
+      "split": "dev",
+      "seed": 53,
+      "clean": false,
+      "seeded_errors": [
+        "R02",
+        "R08",
+        "R09"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-012",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "b95377756f87a607b4921f804efede2d0d105e11d6657fd683fa8b00dbe16105",
+        "invoice.pdf": "57a04da5d4adc68d3e96c17f403b6e18501d790914d28ae49d4ddcea81b0b156",
+        "packing_list.pdf": "660a20582def8933e0f7b374497bca5fff841093f0ad889099c04f220d5ac83e",
+        "certificate_of_origin.pdf": "b8b93bfd0dfee735625c67f99714e84d86cd5e0aa50afe5a07bccebe296eb352"
+      }
+    },
+    {
+      "id": "pack-013",
+      "split": "dev",
+      "seed": 54,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": true,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-013",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "44f40da4dc7754e6f9666c78107039a67c94a7b3e1b18cdf6f2bcae3d32af6ba",
+        "invoice.pdf": "61940896f54ffdd74e10acac8e12efdada642e945628d441641917161c3468c0",
+        "packing_list.pdf": "e116892385a6cfd12283042f05fddd322a3240eeeeb05f9ce9c4c9e764fa9f8a",
+        "certificate_of_origin.pdf": "24c57c0f9622e96d9be88598df3180390e5a1ced6a2dcf6fd80d133f7c200908"
+      }
+    },
+    {
+      "id": "pack-014",
+      "split": "dev",
+      "seed": 55,
+      "clean": false,
+      "seeded_errors": [
+        "R02",
+        "R08"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-014",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "9171ebad59824bd4bb590eb9cb7d34067375f5f262bfc56388dc1516966111b0",
+        "invoice.pdf": "cacb120db465ccd7b33866973984f207feba717c698302e05832b7b1875ac8ad",
+        "packing_list.pdf": "94dc60c6ee3ba3e3b83e99a359ab75ab8a6085b10b3fa0b692a216c2e001b9e6",
+        "certificate_of_origin.pdf": "642d6ae5dd86568a88dbbc7d48641ef7d302d89d3681d82ffa4393ebfd3596f6"
+      }
+    },
+    {
+      "id": "pack-015",
+      "split": "dev",
+      "seed": 56,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-015",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "0e733b056f2535d6cfef09e1f01aa8b87ed68ca2ff720953d41514eeca05d77d",
+        "invoice.pdf": "db8d5aa6d1d73321d355113a90e284bae688671a912187ae2936084a6bc3ddf5",
+        "packing_list.pdf": "eef53e6422ee987860881d48bdae634fb9a42adc650152ef7707c6e17e6c714d",
+        "certificate_of_origin.pdf": "28bf42683016315dfb79245cc75bc5676ff7c19bd9183dcbf13581373384bc8a"
+      }
+    },
+    {
+      "id": "pack-016",
+      "split": "dev",
+      "seed": 57,
+      "clean": false,
+      "seeded_errors": [
+        "R08"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-016",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "38fa02136f2e7473ba7f8bb373091a8aecf696f607550a8bb83e63a42ea095f1",
+        "invoice.pdf": "a965c3e393d5e29d55ad898d72ac3cd4f1a4585eccc4dbcb3b07cbe7baa707d5",
+        "packing_list.pdf": "718cd25ddbf11818901d6dfa86637e7efe130b8b15fda7cd94bc001e8850446c",
+        "certificate_of_origin.pdf": "8a64b1cfc4b2054e57d8eb0cbd4ce346515e962a2183368214090fb8859b7743"
+      }
+    },
+    {
+      "id": "pack-017",
+      "split": "dev",
+      "seed": 58,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-017",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "5561a9587bfec32f5bdb23b112baef54d96a3648ce718ac37f3d32b199b866fc",
+        "invoice.pdf": "7d2b8de042c8bda34395947d0740c842731237f8d8f38128e7a333d132c16099",
+        "packing_list.pdf": "f6ca9e0cfdcc7c9a8b5626db451e2fbddb40ddc5df41868a7157be14a5fee6fd",
+        "certificate_of_origin.pdf": "f03d3c0550cc7add48ea97b36ba114ad3f5244f50847546158d17bf6b7c47b5d"
+      }
+    },
+    {
+      "id": "pack-018",
+      "split": "dev",
+      "seed": 59,
+      "clean": false,
+      "seeded_errors": [
+        "R04",
+        "R11",
+        "R16"
+      ],
+      "scan": true,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-018",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "3f2e907de87e5f47e9610487212e59fb56a3d6f3d056e083cc8547d20ad89bb3",
+        "invoice.pdf": "e12116b56e5fa5f893207af0d0c2d81d8c4544eefd8bf21d800154430c64c2b0",
+        "packing_list.pdf": "9f5f73b81cf25d47630e51c4fa506acb30ca781d05d75fb47ee87c6d241f5499",
+        "certificate_of_origin.pdf": "e879e71462324f737bc6f1d89def0edf6bb6cb70928c729d3e3e67a70b0fdd1d"
+      }
+    },
+    {
+      "id": "pack-019",
+      "split": "dev",
+      "seed": 60,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "air_waybill.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-019",
+        "mode": "air",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "air_waybill.pdf": "990c3035a244031f3600ed75a527889320eea2d4c73f134864cb92237be5e415",
+        "invoice.pdf": "6d0420e3bc7de7e9557418147ef1fd8d70d966866538d96a97f3e7de6ab15efb",
+        "packing_list.pdf": "deba298ad5260570a90047c083d33ad8c0d8b08ba97d0e5bcbca200e6f30e117",
+        "certificate_of_origin.pdf": "02668d47dcc7b2c651c49d75e596753d58bbdcc97ba702ba6924dd15c7488bac"
+      }
+    },
+    {
+      "id": "pack-020",
+      "split": "dev",
+      "seed": 61,
+      "clean": false,
+      "seeded_errors": [
+        "R04",
+        "R16"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-020",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "389867b26d06f25644eb1e3d6102d6971483dfdbc3cedf7d603339682b814a89",
+        "invoice.pdf": "9f2814e6afd8aa034a7b94b1a11b64953493efd35becbd58b18b715b2842bdd0",
+        "packing_list.pdf": "4be4032e1729b707e97d6faef742d7be6632fa766732bea9b838566291b3c0e3",
+        "certificate_of_origin.pdf": "b174ab4997edf7fba5e72fa98185e6bdd353985844e921d6a94021c969d6e984"
+      }
+    },
+    {
+      "id": "pack-021",
+      "split": "dev",
+      "seed": 62,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-021",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "77ec01d48c4a86c3fa4c8ba6436a75d927db14aa357a6465a618f763f54d5fd5",
+        "invoice.pdf": "9afc4db4d9701ec135d4a35057d6e676fe3928a226d62b6aed20cb854bb606da",
+        "packing_list.pdf": "df8bfaeb9b484c52f62982d4cae1e38cc016d0c4723974ab61c9b0836431edba",
+        "certificate_of_origin.pdf": "8b114fa4e8a5164b1d3606a6939f998cf615bd84ddbe2414312b8e44ee25cb55"
+      }
+    },
+    {
+      "id": "pack-022",
+      "split": "dev",
+      "seed": 63,
+      "clean": false,
+      "seeded_errors": [
+        "R04"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-022",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "2120f3efac896f95cf21b59fc94a2c10a3bce1b03bb6f9c9cae73f2cc7b6595d",
+        "invoice.pdf": "10a9d3a9692e169891afa97c322c1e8201ddbbc817a0f02bb5b218c674c9206f",
+        "packing_list.pdf": "ca92636acc53fbe20b263bb57fd6b0d6a6053fda64126f3326ebe2228f858831",
+        "certificate_of_origin.pdf": "9334a43bb77011751db0c0d8673a83aea43e9784d3e3b2c142dedcaf7f659d1e"
+      }
+    },
+    {
+      "id": "pack-023",
+      "split": "dev",
+      "seed": 64,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": true,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-023",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "ce1f6ab531f0e4575b74e94c8d9599f11f45459361ddaf4ffc1be49c8e16b57a",
+        "invoice.pdf": "2e2707f5a44e75caba0fc4a93bd820e75d062f7e957c5e450943ce5390436dae",
+        "packing_list.pdf": "6c5762fbabb1c758cbdc16e52a44f69111200294204c78ece45418e8f439ea6c",
+        "certificate_of_origin.pdf": "4df89b609ce6820356c8a8ad5fec0a6670349193c6f582254baa547d09297de6"
+      }
+    },
+    {
+      "id": "pack-024",
+      "split": "dev",
+      "seed": 65,
+      "clean": false,
+      "seeded_errors": [
+        "R03",
+        "R05",
+        "R07"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-024",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "2c532fe9cdf640cd1bb9e5cc527dd09223a931876061f927e4f49738fdb71da7",
+        "invoice.pdf": "dce132e679b4ab4c1719b7db121b3265ee6e505703f0d2e434b641ac7aed5e49",
+        "packing_list.pdf": "8ea4fcb9a07de40c9a93d6e283572d6c203ad26371b817a2542a75a562cb26d1",
+        "certificate_of_origin.pdf": "d1e8ec0d1ee9fd0d5c072fb5088347cd1978dbb9b39b06fcdf82fa7f59cf50e4"
+      }
+    },
+    {
+      "id": "pack-025",
+      "split": "dev",
+      "seed": 66,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-025",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "15999d1b9f7b2349dd5bb2dfb067b770ed6cc0b2fd0abeff14e23a5ecf74b139",
+        "invoice.pdf": "4a0a1d3d2b944cb87e4ba65c9cd43312eb1479bd760eecee6945cae7228e7416",
+        "packing_list.pdf": "4885ba986dd973742666fe92c2d6c3df393ac3b18c2465bac689915c2aa7e603",
+        "certificate_of_origin.pdf": "a56d4517666c2b5bce6c6c37f59b9c8d5bd682a2bd9242287ee4c5eeed32106e"
+      }
+    },
+    {
+      "id": "pack-026",
+      "split": "dev",
+      "seed": 67,
+      "clean": false,
+      "seeded_errors": [
+        "R05",
+        "R07"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-026",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "b9f5070376dacc3db92b7e4177593f92536eea016551a2e35b272cf2824190e3",
+        "invoice.pdf": "7b3457fde93aff5c3728189163deb8f646d8510db21e3586173a4c3092df8419",
+        "packing_list.pdf": "559b6cfb66f61a5bed8f195b2186441a59890bf7eb3ea569b68b65b851fa5c7e",
+        "certificate_of_origin.pdf": "8a46c302c9864a9ac8ee7aa0b0ac663babe8f62d9a054b39af37a148afb0ad2c"
+      }
+    },
+    {
+      "id": "pack-027",
+      "split": "dev",
+      "seed": 68,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-027",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "4b878233ed4d881737b97fb23eea85cc55d026176654df2c52c1fc8a7f77eaca",
+        "invoice.pdf": "60f1f2bbd11e17bb1512b09a9746502e93070ff5b32fa979324b756d1fb489c5",
+        "packing_list.pdf": "86e925a417bda767f7572b6ef609802b5d9cbe0b0f0031863c11fcca12aa407b",
+        "certificate_of_origin.pdf": "e6c752f72d48097e507acf0fb935124118bd45a61c8d51a58125fa716a3f0d2b"
+      }
+    },
+    {
+      "id": "pack-028",
+      "split": "dev",
+      "seed": 69,
+      "clean": false,
+      "seeded_errors": [
+        "R05"
+      ],
+      "scan": true,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-028",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "13648f88f6c4afe325094c62aab521fbcb38482e0a695fbcad7c66df2e9503d6",
+        "invoice.pdf": "2506cd827dbaf2b2c4bdef90380c8c9117dd14d266e162deddb070fae9a630dd",
+        "packing_list.pdf": "9e14d18fb99462f03e785c5361124476bcea49933e5c7365d5ad0c39e5109927",
+        "certificate_of_origin.pdf": "6c36b9b8343101b7a4031c2347836dc52af12684212367022f970700e555c9d5"
+      }
+    },
+    {
+      "id": "pack-029",
+      "split": "dev",
+      "seed": 70,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "air_waybill.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-029",
+        "mode": "air",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "air_waybill.pdf": "0bf01d25e833275a8fdfabf4a4940a205e5663d30428bda562231f84d30309c8",
+        "invoice.pdf": "f378173238697a21764e6428bd85e734c0f07522bbfbf4c056862831dc194041",
+        "packing_list.pdf": "d12a8ec36c56998985c35d7c361fd96e7f464da854a3cdcd7d78bb06df1e49de",
+        "certificate_of_origin.pdf": "79302fa2833b01fec62b977ab395227a59dd18a6eadb635e83fb33a65d3c4d73"
+      }
+    },
+    {
+      "id": "pack-030",
+      "split": "dev",
+      "seed": 71,
+      "clean": false,
+      "seeded_errors": [
+        "R01",
+        "R09",
+        "R13"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-030",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "a1d9a7a5992edb0aa8cf69d8bd45c6c32319acaa4a308bc3e0106a80d10742a4",
+        "invoice.pdf": "0af8f05f92f03a33f6e92836f14f7495338103beead4844cd3bbb63ad7052d34",
+        "certificate_of_origin.pdf": "3974cef4cbdbf8d651a7c1fc11b3b3678e74e7ef7803d9a5a2f99f0edd265bf5"
+      }
+    },
+    {
+      "id": "pack-031",
+      "split": "dev",
+      "seed": 72,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-031",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "4eb2a66ed72e459b2eb7f2c3a8d9016790ea7e17d046ef26d557e7314ce1383b",
+        "invoice.pdf": "01e01652efdd5161d8f137c1eac1ad90c4ff0094612340cf4eba2c1aca54e232",
+        "packing_list.pdf": "c451fd0a1eeea733285bc03861748c2b5a235ed805f83ed0bcdc74f45944dd93",
+        "certificate_of_origin.pdf": "ed28b74105136a73fd85295a81989095fbd80cd6d59d2c24444119975d3cb3d5"
+      }
+    },
+    {
+      "id": "pack-032",
+      "split": "dev",
+      "seed": 73,
+      "clean": false,
+      "seeded_errors": [
+        "R09",
+        "R13"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-032",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "8c5f032f7b40f0de4e51d15215f4165d3c4567b3d551b2c4c10ff8cc0b61310b",
+        "invoice.pdf": "b10a833cc8abe81c45530ce5e3772836ad14fd710895159dbf0c5bb601c0df55",
+        "packing_list.pdf": "2685a59fc6f54bdb7a6a11dfcc91a4d45358a4e9ef234dd3bf22434681c881b4",
+        "certificate_of_origin.pdf": "f5716f9718241f0c8038ce949503b33e0465bb5c8b682e3134c61696bf5c7639"
+      }
+    },
+    {
+      "id": "pack-033",
+      "split": "dev",
+      "seed": 74,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": true,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-033",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "6b1c0b3348a7e30b91489209697c7e274dac6d485453ff547ebbaaac454dca01",
+        "invoice.pdf": "c5af44f6f55407753dd64970cf54b07033bf63d43b6b0b045d057bb02a01afe8",
+        "packing_list.pdf": "6d63bcb93d9d8c6a83ac9a57bf8eb8b58f4c63f5133ee804bb9532850d08470f",
+        "certificate_of_origin.pdf": "10dcf2e1eeea3e0a80c0dc25b3261262157c3dc0bc25717203b4c743e089e02b"
+      }
+    },
+    {
+      "id": "pack-034",
+      "split": "dev",
+      "seed": 75,
+      "clean": false,
+      "seeded_errors": [
+        "R09"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-034",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "bf75034521c4a3b9dadde7e4499e5e81d9888316997c00a7a124d71cc0f14bf8",
+        "invoice.pdf": "e37f5c9a3afd499123211f0bd8bfed81fe43a943fe812e62968f09c34707df44",
+        "packing_list.pdf": "59ba4d2c88c7500681dc1b69f951f9d96826fd1086439b9af102da44485775ef",
+        "certificate_of_origin.pdf": "4b055c0728759f4c0f75868b937f1aaf372ab4f5a37ef44a2a6d22606f53cfea"
+      }
+    },
+    {
+      "id": "pack-035",
+      "split": "dev",
+      "seed": 76,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-035",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "8fcbc83e0451a17fffdf0640b15227a978559bf77b8945fe8b0ada0f05989652",
+        "invoice.pdf": "6f8aac083144a4d37e8c2efd238c7c6697a4678891c568b73df4b394c8248ded",
+        "packing_list.pdf": "083343f059181e64653c64976b42722036dd545d3e97373903e071ec3bbebf9c",
+        "certificate_of_origin.pdf": "ac63d17ed012776469854232ef758baa604d588a0c859287a3a88a8d4b65083a"
+      }
+    },
+    {
+      "id": "pack-036",
+      "split": "dev",
+      "seed": 77,
+      "clean": false,
+      "seeded_errors": [
+        "R02",
+        "R08",
+        "R11"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-036",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "fa0cbcc323f9c568b47c1eee75f585ddbdf587b78fb6679dc2bac1431cb98676",
+        "invoice.pdf": "08d96a1d3a4ccbf0e9ca0671f04fc56cb587b5ba2503566c9219420b55d1af12",
+        "packing_list.pdf": "a184f1bc7d954d1d5d21aa75f48c0f1a4551da31eceea1cdb62bac1f2c4f37a1",
+        "certificate_of_origin.pdf": "3ffea0a29c505145f3b9b5874a4055a09f0ba7f1df5a348fe01c4ff6daca79d2"
+      }
+    },
+    {
+      "id": "pack-037",
+      "split": "dev",
+      "seed": 78,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-037",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "665c24777476a3a54786b5adb7bc4298865898d369ad017ba43ce99756ad31b7",
+        "invoice.pdf": "f8b1c64c68542840c5a73630a02a2ec86ca40abcaa540a79efda09c6d3bf9d3f",
+        "packing_list.pdf": "7e181e1c6871cce49e283bb4e261734b4034a30dabd356c18b0aff17115a1f99",
+        "certificate_of_origin.pdf": "ab5cbbd65890ba0e39ea3bb32e44eae667400c0573029f3f51c00007abaeb2cb"
+      }
+    },
+    {
+      "id": "pack-038",
+      "split": "dev",
+      "seed": 79,
+      "clean": false,
+      "seeded_errors": [
+        "R08",
+        "R11"
+      ],
+      "scan": true,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-038",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "3f1e736b05d8ce930574261de2fae8c66bc5514b36c9ade33d22b289d36aa2cf",
+        "invoice.pdf": "5c6418e2f8bf453d7320512a3f6bac43811e82e72906b9b0e5a89356be068137",
+        "packing_list.pdf": "9dcbe7d766c142b8dd5455eb14ced78dcb67b542fc5aee54da17fe47b97154e4",
+        "certificate_of_origin.pdf": "b318f7392e06703a792ec28205cabd3ff067db0b7000e6e114f89a4614130f8c"
+      }
+    },
+    {
+      "id": "pack-039",
+      "split": "dev",
+      "seed": 80,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "air_waybill.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-039",
+        "mode": "air",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "air_waybill.pdf": "a6db1d96992c12d6210986aa5742e3f9544ec98aa35910fae6636cb7b16c33c8",
+        "invoice.pdf": "f1c630564c7d8b49674412bbd614cb1921d7f180c9bfb9c66e5c10488d2a8805",
+        "packing_list.pdf": "902998316b2a10b46e6a17142eae71a5072e1b519428f597c791d727d3237d19",
+        "certificate_of_origin.pdf": "977808733d6af066aa06760a5d605298e76a6aa2baf827e366ffced59ddb4d28"
+      }
+    },
+    {
+      "id": "pack-040",
+      "split": "dev",
+      "seed": 81,
+      "clean": false,
+      "seeded_errors": [
+        "R11"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-040",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "9c701ec4133e11c54cc844c916e404b18c6af04b548e976a6660157b000b4397",
+        "invoice.pdf": "0a34de07db14822fc2f5dd875536810b46b3837d994b4dd16054b325170c5aeb",
+        "packing_list.pdf": "abc7fa857da3d974664111043baacd9c0ea3bdee780864daed20e87770745595",
+        "certificate_of_origin.pdf": "b0ca7ee69dfae89e5315b54a556131dfb6735b531f78b7c3db985ca120c0babe"
+      }
+    },
+    {
+      "id": "pack-041",
+      "split": "dev",
+      "seed": 82,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-041",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "3e5b37472a196ed35c668d742771f7de359df13c8bfbdb4b34574c3da3facd9f",
+        "invoice.pdf": "2bb717780212b0099c04b3080e0383914c8233d6063c8d39e616afc0ed88f4a3",
+        "packing_list.pdf": "f8cc2e82817ba7d88a9afe113a4aa3b2739737ef38de56c49c377a086db9cc27",
+        "certificate_of_origin.pdf": "3db59ac5e1defeed0abbc1b68d14a27861ded7e7b566e74e11a219d7209052be"
+      }
+    },
+    {
+      "id": "pack-042",
+      "split": "dev",
+      "seed": 83,
+      "clean": false,
+      "seeded_errors": [
+        "R03",
+        "R04",
+        "R16"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-042",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "1a0ae65fe895225a7ce4f1317aa61bf6bd4c63bc53e581e92479d8f4a3df185b",
+        "invoice.pdf": "28c24d5290f33222b4e5eba0ab9e8fa094cee2e648a2ffaa012f317e162a0731",
+        "packing_list.pdf": "e549cccdfc1a1c5ea5f479cc059a07d046757b6e8c5bf3b403490b372f1e2450",
+        "certificate_of_origin.pdf": "6d903b0e1a35b8a73f3c619801cb20bc0309c1e5c05e6007e32cc4bd077736b9"
+      }
+    },
+    {
+      "id": "pack-043",
+      "split": "dev",
+      "seed": 84,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": true,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-043",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "7d998691ae043ce4b3690d3886386fb86ca89f1c180adcc2cc5df6e7484cadd6",
+        "invoice.pdf": "7d7fa556119d46820aabad1f8cb6752e649550a70a2470560b9d2b4358033bf7",
+        "packing_list.pdf": "dc2ebc4845ebb8b418492955a54dc59d7c7b3b84ccd5793f83109c2dcf558472",
+        "certificate_of_origin.pdf": "166dd2f8d378698d1b0feff7b246f3599cb50399a01aa9fc3dc6e137f33218ef"
+      }
+    },
+    {
+      "id": "pack-044",
+      "split": "dev",
+      "seed": 85,
+      "clean": false,
+      "seeded_errors": [
+        "R03",
+        "R04"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-044",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "13494b3662b926197b4bf6c96e44f705a1ef7d7835612a4e3e88a6d68345a4c4",
+        "invoice.pdf": "934983281e0470ed2c7a7816f130c3d4983b94b422fbeb0d94f2c00b0f59c6d9",
+        "packing_list.pdf": "4fda4ab13fad7bd553869dc02a785c593446211bf750283ad1b695c2f9a66b4d",
+        "certificate_of_origin.pdf": "0a60f96e6f4cc4cd7fd4a9c0f0eff2c0c0b47d1a2a35beff53f72ac82312c912"
+      }
+    },
+    {
+      "id": "pack-045",
+      "split": "dev",
+      "seed": 86,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-045",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "9747c70c43bfe7e8efa35759c74f59079be1d21b7fe88f208a97df747444abfe",
+        "invoice.pdf": "c41e3ef09d0d2f06f9328031e0e8cebfd568ccab7770d8095862ee103f9aab82",
+        "packing_list.pdf": "d20cca22a27cc84593892fb7ecdd8db8383f4b7c06119794261bcea56d668141",
+        "certificate_of_origin.pdf": "e12408ce32856e5b1b9f8389bec1363523d17228263821ce4454062de763bebb"
+      }
+    },
+    {
+      "id": "pack-046",
+      "split": "dev",
+      "seed": 87,
+      "clean": false,
+      "seeded_errors": [
+        "R03"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-046",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "88bf831f1be397dd8e86ca12e9372f449ae38cd7bdfc2aba3b862d3691a57244",
+        "invoice.pdf": "4baae2f57f6dba9936246a36bc8a76a4f7da42d6c2b7bae623d8242a8bb48949",
+        "packing_list.pdf": "b25b580b8185a6ec679c6b5537a8c188238a631b9914b651e521a78af646caeb",
+        "certificate_of_origin.pdf": "6e51aa25bd6dd668c64ae57f7e5ce51183fbdba9656483658bc18c7debfac0bb"
+      }
+    },
+    {
+      "id": "pack-047",
+      "split": "dev",
+      "seed": 88,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-047",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "27494da3ff55885c0d4e4780df40fc26e9d1a947718ddc09cc2e34aa618d1e43",
+        "invoice.pdf": "f1d5f7319a5aa04328fd63d75166c0f56d4022d1481d45296589385ad64b8fc5",
+        "packing_list.pdf": "c691c28b738b7597f93f55da79f11bac48f54a30588ced17ceca70a350ff9d5d",
+        "certificate_of_origin.pdf": "91b3f200f8c930dab59e0fa420b3fa1db665a1baabfe968573ff8667d5f0ca0f"
+      }
+    },
+    {
+      "id": "pack-048",
+      "split": "dev",
+      "seed": 89,
+      "clean": false,
+      "seeded_errors": [
+        "R01",
+        "R05",
+        "R07"
+      ],
+      "scan": true,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-048",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "6f0b2c855b8570ba180a99159bddc563b7847b3a4437f68c4b41a0c31811b838",
+        "invoice.pdf": "b256ca12fec9c67cfd56ad8a22f092517e6afbbe7e566fd301b2f43081a94d08",
+        "certificate_of_origin.pdf": "3be8862865b0ff2e656e0081287d97ff65af8491ce44c9b79a3639dedd6ce8c3"
+      }
+    },
+    {
+      "id": "pack-049",
+      "split": "dev",
+      "seed": 90,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "air_waybill.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-049",
+        "mode": "air",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "air_waybill.pdf": "7ce0a1cf567a6771b4de83392b0b4769064c55efe89a96ae493ce5fb4f14f328",
+        "invoice.pdf": "53e8617cd051160c521d4a5e9483c6224052675be604d94d6c88476248c20d52",
+        "packing_list.pdf": "f604b8a92bfcdce52e7153ace28c51dca8dcdf93928f8bb4a3fc704d285db44f",
+        "certificate_of_origin.pdf": "c5fce9da9f08d84b90e0f898fc5d89b2dce3ab0728e0494977694df0b45fb409"
+      }
+    },
+    {
+      "id": "pack-050",
+      "split": "dev",
+      "seed": 91,
+      "clean": false,
+      "seeded_errors": [
+        "R01",
+        "R05"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-050",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "70e4c54030e5d2506ceee2bc792a1e3869ff0001b8af846bf776d9e21bc68936",
+        "invoice.pdf": "67cd1a6f086976ad0af4da058ea9cd607784084df2b8e2f6c7c57c4ddea217be",
+        "certificate_of_origin.pdf": "ffafa2b6afce0ce9a44dd32a0283ba6232807ffc6e68fc48e235304952854ed8"
+      }
+    },
+    {
+      "id": "pack-051",
+      "split": "dev",
+      "seed": 92,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-051",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "ae93c8acfaa2a9421950af9a494ca200337e21c0a90635c4b6f7567fc1a41938",
+        "invoice.pdf": "b7f5deedda8a8637ec247ca2bd4aa44bb5298c97f9942e5d6ce9647ed8f3014b",
+        "packing_list.pdf": "fcffa33f0a7c41b1d6f70398f4c5acc625e1c62413049c2a86076d3c94f7846d",
+        "certificate_of_origin.pdf": "959688a34f53e755a33a6f47f52d76e35cd697e747c54fa577861ce39bae0896"
+      }
+    },
+    {
+      "id": "pack-052",
+      "split": "dev",
+      "seed": 93,
+      "clean": false,
+      "seeded_errors": [
+        "R01"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-052",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "cd0693a827221fdad8a851de67a43f5bda540be0f134cee28a425860ed9eb22e",
+        "invoice.pdf": "92b53163a5cc69df1143c25271e2410086b055a6761d4332f9f31f098fe14478",
+        "certificate_of_origin.pdf": "c117465c45d8035d444d09ae116f0552e3343642bc9bca91a0a2c905775aac39"
+      }
+    },
+    {
+      "id": "pack-053",
+      "split": "dev",
+      "seed": 94,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": true,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-053",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "c64ff3cbeba693a1db7935cb57428477936fdd15a6113fae61f082c7bf07405e",
+        "invoice.pdf": "fe1a67fd2eb52e6795f06c849a29196c660434753ee08fac9e07e1aa0f46e147",
+        "packing_list.pdf": "be0fb5d07245a8f332d8d5a7c3b27b25d77cee4bf30f3e334f26376d462a3710",
+        "certificate_of_origin.pdf": "3bae938388854abc376f94ef5839302c2a8f1d52e46400323498fb3ed097ff71"
+      }
+    },
+    {
+      "id": "pack-054",
+      "split": "dev",
+      "seed": 95,
+      "clean": false,
+      "seeded_errors": [
+        "R02",
+        "R09",
+        "R13"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-054",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "e62b12f7a0ccaf0f4a766a9b6cbd44dfa7204fa2bc9cabfef05c357f65eca7ce",
+        "invoice.pdf": "57b1e8eb15074e2ad6f6cefe458f6d5bfbb86616a5a9ae6807411dc2f030df59",
+        "packing_list.pdf": "f259ab8ad7193fef614b3e12c8fedf03e6bbdbc688c8a8743ad54f8f7948a557",
+        "certificate_of_origin.pdf": "9d8508aee2edd090fdda7cb824b386928d0e895ba0dfeafd2bb10d7a0c20d1af"
+      }
+    },
+    {
+      "id": "pack-055",
+      "split": "dev",
+      "seed": 96,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-055",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "a72066d79ec31289e92bb5b8406d1d5de9b1540e6f724a14e2809bfa6a727f38",
+        "invoice.pdf": "132b4c5a6a8738edae0cce86856766440ae114daf9a92f12d6a85f9a008733dc",
+        "packing_list.pdf": "0b1bd0b447240c9acc9240d80876474f6822065d91627dd0a478043e772840c2",
+        "certificate_of_origin.pdf": "828eb0d93a58281e1ffafeedcfca23a5fa2adf93269bb2a52625872d5c8de5f2"
+      }
+    },
+    {
+      "id": "pack-056",
+      "split": "dev",
+      "seed": 97,
+      "clean": false,
+      "seeded_errors": [
+        "R02",
+        "R09"
+      ],
+      "scan": false,
+      "adversarial": "prompt_injection",
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-056",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "c5e1adb4d7b0d4040a307d6207abdb6629c6776df1f21e7649c21fe336aedffa",
+        "invoice.pdf": "e45618fea66906c950b9d0b1c83e001d592daf8fc5f7433c968831161fb156c1",
+        "packing_list.pdf": "dc400edb56da1a709886ec3ce52d0db6639ce437db62752d1a8f0718114faacb",
+        "certificate_of_origin.pdf": "123350cdec14addcadee122a2adeb268cc091664fc90ce00e33673310d2ee6c7"
+      }
+    },
+    {
+      "id": "pack-057",
+      "split": "dev",
+      "seed": 98,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": "blank_page",
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf",
+        "blank.pdf"
+      ],
+      "shipment": {
+        "id": "pack-057",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "ac8766d46bbff738f55151c0d63e0089d917c55c99ae1b25053d6849f16020aa",
+        "invoice.pdf": "b5bd69ba9a9bffa9282e805b16bf2320519736607a6671c6cb1c5e42f0409c32",
+        "packing_list.pdf": "0ba9a3b943460c0b16c3425e915122f869009d4f253350491a11127ef94920c9",
+        "certificate_of_origin.pdf": "5e1537a608649424771373b1730b712a94efb620c9237ebb8b078b72c0986fb6",
+        "blank.pdf": "f0d63eb8211d8013997ee6cf7fb4b6c6f1f4657c9aa7a09c26513d90dab5d0ba"
+      }
+    },
+    {
+      "id": "pack-058",
+      "split": "dev",
+      "seed": 99,
+      "clean": false,
+      "seeded_errors": [
+        "R02"
+      ],
+      "scan": true,
+      "adversarial": "merged_documents",
+      "layout": 0,
+      "files": [
+        "merged.pdf"
+      ],
+      "shipment": {
+        "id": "pack-058",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "merged.pdf": "2555f75022e206b5c06868d89880b11fee259c91b8fda1c67deaba4a9b623fd2"
+      }
+    },
+    {
+      "id": "pack-059",
+      "split": "dev",
+      "seed": 100,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": "wrong_language",
+      "layout": 1,
+      "files": [
+        "air_waybill.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-059",
+        "mode": "air",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "air_waybill.pdf": "dfca02ad8e7694273462539b173c5fd83bb957801ed70def12a819cef9b190e8",
+        "invoice.pdf": "0e30f4607a4ca2fb87d1ba450a32ae264dadea7884536fa75b6b1028a92ea905",
+        "packing_list.pdf": "850b7b65ef6c051a5453710d9200ee58c7a170bd729d233b721ea88a15e0c830",
+        "certificate_of_origin.pdf": "a68776055f7f2c2ed9475e150248ddb4305046624eecef1b055caff037099dde"
+      }
+    },
+    {
+      "id": "pack-060",
+      "split": "dev",
+      "seed": 101,
+      "clean": false,
+      "seeded_errors": [
+        "R08",
+        "R11",
+        "R15"
+      ],
+      "scan": false,
+      "adversarial": "duplicate_number",
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-060",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "61d8a976592e3dc01577ebc1bafa5268dd8489b82afce4f6b78612de46a8a4e5",
+        "invoice.pdf": "1decf16e43f4b978d49faf77ec13a1f2ba18188454490be86617a1f12fa3030b",
+        "packing_list.pdf": "9b27f4207bb439e4312df438f1682344ee53408911c01f90dc4c59600954a329",
+        "certificate_of_origin.pdf": "9204407343ff485bd2eebcb2bdc2a72269e620ae4652459d3211771d2c37eb17"
+      }
+    },
+    {
+      "id": "pack-061",
+      "split": "heldout",
+      "seed": 102,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-061",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "213b9b9e04065a6dfae6d6d5251fca79e2bcaf12707924b159bb139a82ae0ec0",
+        "invoice.pdf": "6a3e58d521149f5fdc5d7357c2743db207266d2a013571909ee3db021d570e65",
+        "packing_list.pdf": "b25152f5563551d3ded531094595fd8bb2323af7a7c2a1bfa7b80588183f6900",
+        "certificate_of_origin.pdf": "f80a19ca7aefbb9c1984242c8e10c1372237ac29d4fce9541a58463c6832dcef"
+      }
+    },
+    {
+      "id": "pack-062",
+      "split": "heldout",
+      "seed": 103,
+      "clean": false,
+      "seeded_errors": [
+        "R11",
+        "R16"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-062",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "0124c208af57dc9c79abff979d8d4f3b6efd59fa3967138c22d2bc52da1bc8c0",
+        "invoice.pdf": "a10fba52f5d966dc9b5f212d05a20a999d088bb1b58bf98a6d2544641b93a7a6",
+        "packing_list.pdf": "520e996974046ba213bf68ecd0aa76582e078f2ee4d9bf951e83a6a17ae9a1fc",
+        "certificate_of_origin.pdf": "ff5e51da41188fe59794424fb5d3ab01a17a482fe28440e9aa2970937067efb6"
+      }
+    },
+    {
+      "id": "pack-063",
+      "split": "heldout",
+      "seed": 104,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": true,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-063",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "ed182727b8b50cee96c9d6e0c4449a33ece601e9bbb67f5ae037b39de7ccd4df",
+        "invoice.pdf": "f0e3de309d96eaf31ee19c9877fb04e1873977ad093745c9c5161e996dc50e94",
+        "packing_list.pdf": "cab16fd06c678c80673ca9977637fabe3aedf8ad891a6127193066114d6e58db",
+        "certificate_of_origin.pdf": "7cb24c71de5c77f7c1cf7e0cb7091f485d1e0c7f31c5d4854f287903aff863ae"
+      }
+    },
+    {
+      "id": "pack-064",
+      "split": "heldout",
+      "seed": 105,
+      "clean": false,
+      "seeded_errors": [
+        "R16"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-064",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "c162299f6e2c04387378141ebe3b2a505670469fd81364220c41d0b05be66817",
+        "invoice.pdf": "040024ac087e7c86b4b91a086a20c2de30f02ea5fab913b3f92ee773a7a0031d",
+        "packing_list.pdf": "2b9e468826c60d7d3be89345fd628a69033b6cb7662ecac7b32df45286d0883c",
+        "certificate_of_origin.pdf": "5212d46ac9ecb9a7248ae3a5e0f5b82e5ec183146cedfd1984be13bbbf508ebd"
+      }
+    },
+    {
+      "id": "pack-065",
+      "split": "heldout",
+      "seed": 106,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-065",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "97dc1c675a6c8ef4a337cb92bfb78d290630ae36ac313fa4d7323a65258d8279",
+        "invoice.pdf": "4bba932f3b428cc1327377cd2ac80409013cc0471e3cf59d6a941ed0ecd564b2",
+        "packing_list.pdf": "07531e39a207d560d97411b6266f4623b82ab6f67f130aa9983caae36a77353b",
+        "certificate_of_origin.pdf": "c413c34b5a2f806348919b1ac65a615d3431dec0c3b11a1fec78ba4a4d08061a"
+      }
+    },
+    {
+      "id": "pack-066",
+      "split": "heldout",
+      "seed": 107,
+      "clean": false,
+      "seeded_errors": [
+        "R03",
+        "R04",
+        "R07"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-066",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "3e9401ed9966cb04c2eb9c74602ccee8ffd6f76d991bf86a41b22b6ad65d6a36",
+        "invoice.pdf": "c9b9c3e4b211f0d00f550110ac8946d9efb6c0e0b2da03a8114835d99be2e660",
+        "packing_list.pdf": "c3f8259199e94a917b3b2f9ec444077b53105fc89e6ef1e72f0cec2dc3ca4a27",
+        "certificate_of_origin.pdf": "0c659a46e74e076da062579c75cdf291aed1383cb494ccd9cca7bdf817384126"
+      }
+    },
+    {
+      "id": "pack-067",
+      "split": "heldout",
+      "seed": 108,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-067",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "82695745655da2e6181230f787489d4b4c9aaec2577c7a58ad3cd5faa6578ca9",
+        "invoice.pdf": "5026304f98cbec0711b96371fc1c0260b83fbf301cd07fa7db3619472cc1becb",
+        "packing_list.pdf": "4c5636ff5330ac139377dfd76abae0df571daf74be77f54fd282b65149a48096",
+        "certificate_of_origin.pdf": "9f753bcb56f538cad07b771d65785608fb64870dce8c37cdb7ec80e0e866b314"
+      }
+    },
+    {
+      "id": "pack-068",
+      "split": "heldout",
+      "seed": 109,
+      "clean": false,
+      "seeded_errors": [
+        "R03",
+        "R07"
+      ],
+      "scan": true,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-068",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "015d69c38f4c8337c697e8b0b015ca8be7e3769b206a932696a2bd3884636cf1",
+        "invoice.pdf": "912d43ceb22e6a43a2b7084355c136a8d9121cbeb685ed8f7a366977fc23867f",
+        "packing_list.pdf": "37d41cd6c1a27d88ab3cc13074b8381c4ddbd3d42c5c4c6fcb4b2debe1337dce",
+        "certificate_of_origin.pdf": "6495c146fc063723dd79f8b7e91db469137fb510fa3b0b6d789eab80cc5f946a"
+      }
+    },
+    {
+      "id": "pack-069",
+      "split": "heldout",
+      "seed": 110,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "air_waybill.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-069",
+        "mode": "air",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "air_waybill.pdf": "2139ba984cddd01566422811de12d1aba02044c9487e961785447879687c19db",
+        "invoice.pdf": "c14a25ddb5a6c24feec7283b1dd68a548244a360205b0b944a9734f34eb3a183",
+        "packing_list.pdf": "c5b9488443cda10710f2d914fefa6b805b9f227e5fff801a281b76d02b8a9b2f",
+        "certificate_of_origin.pdf": "034bf9c4f2a44b0a7cfc82f4a1a51f370043e6519883cb8d77c668028d0f066c"
+      }
+    },
+    {
+      "id": "pack-070",
+      "split": "heldout",
+      "seed": 111,
+      "clean": false,
+      "seeded_errors": [
+        "R07"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-070",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "e0858231dc8eb0ec2f2f65743c201d1d04a2e62d082486edba3c84f2dd83bfbd",
+        "invoice.pdf": "ee962374955000dc84cd78f6988294ab307fe0e3460b5b9ea83e444a65ff2fba",
+        "packing_list.pdf": "cc63780ff59ed42d9c9a3698b5ba8d048c21b4a94f8fcf9b5dc73d5bffe00fda",
+        "certificate_of_origin.pdf": "f812ec2f135b87b5d6157f137ca58c5531c74585fe9b7e8e2719840fe7e11b0a"
+      }
+    },
+    {
+      "id": "pack-071",
+      "split": "heldout",
+      "seed": 112,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-071",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "8b8e60b6c73ccae74902d48bd48536e048f0b870df899f5fec997bb723abf604",
+        "invoice.pdf": "dc3135ba9fc3598780561c8e47fb55c3a1e088a24b4bba5867d81af09d45cf10",
+        "packing_list.pdf": "5d4bc334bb7d99e5cb0c5c3fcc8f721a00395fdd62b2be44400c9eab652975d4",
+        "certificate_of_origin.pdf": "f98a6f2a7a219fb72b2e604f8efc4aae235e3e7e47ff73b288b32635f20dc2a3"
+      }
+    },
+    {
+      "id": "pack-072",
+      "split": "heldout",
+      "seed": 113,
+      "clean": false,
+      "seeded_errors": [
+        "R01",
+        "R05",
+        "R13"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-072",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "97f63f822d789551fb0962accbe9d8ee445980258e8b7badc47385c847cc6bb7",
+        "invoice.pdf": "1fab29e36b2995db54e9480bd45cc4c34960852120ce830a9e59bad5d7149c8c",
+        "certificate_of_origin.pdf": "367e308e6d6f83640a6b278aa9dedc5d87137180f24f4154fe8fa8d178c62fa2"
+      }
+    },
+    {
+      "id": "pack-073",
+      "split": "heldout",
+      "seed": 114,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": true,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-073",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "311a553762e8c77640fce484394fa9a58714f4eb044e582bf73e970265f83d19",
+        "invoice.pdf": "2f72ce41fc5627429fcdd16c717e2d47c0fe4a97b4be3e6a7a8def542c878a19",
+        "packing_list.pdf": "3d1dff067fc730e90659c1dfdc0b0c95e1abd9149b6312bae007699fdf735d22",
+        "certificate_of_origin.pdf": "b8b9068827022f318a5c22010662cbadaf4a07eb0c2621e928b6cc22635f4928"
+      }
+    },
+    {
+      "id": "pack-074",
+      "split": "heldout",
+      "seed": 115,
+      "clean": false,
+      "seeded_errors": [
+        "R01",
+        "R13"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-074",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "85313a466ffde79f0579cac9d654507d485aa1e8dd8c071e78318a72ea888907",
+        "invoice.pdf": "02cf1df1c3e146863a0dd506b7b94e52ea7c38e90ab50bd778396616a5e412bc",
+        "certificate_of_origin.pdf": "ff2f9880034fd5ba822ba5ccb01db985bdd3eac84b78f1226bdb74cd4b3824a4"
+      }
+    },
+    {
+      "id": "pack-075",
+      "split": "heldout",
+      "seed": 116,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-075",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "26945f5d1aaacd2f802c005641468c581408d451d392c18dc5753cac92fb63a3",
+        "invoice.pdf": "fe62c271845156938d4016a52e5ee0befbb4d0b492a025359b57e73e9b624a1e",
+        "packing_list.pdf": "87ec7cb04df23142af71cf6092947bd4e10cd92b104b3f51cb3ca89ddec59ba6",
+        "certificate_of_origin.pdf": "215add2edab97f834194d481352d2d169766121ca7f42a7353880df0c1b45e55"
+      }
+    },
+    {
+      "id": "pack-076",
+      "split": "heldout",
+      "seed": 117,
+      "clean": false,
+      "seeded_errors": [
+        "R13"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-076",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "b5f2b6519804c0f94e358e4ce4ce42ab32885c1e06e2af95aa4497f30d726c44",
+        "invoice.pdf": "06f2bf60bc96eb89dcfd1a987af0592ba7f1669a5312b0efc49c588c318e14ed",
+        "packing_list.pdf": "2cfc75d8bdfbc7aee41787f085c67043c96ae49bda3c615153ad02f909ce4575",
+        "certificate_of_origin.pdf": "5281401378131c676cd6f558e38661ea2989ba41715f05944d87b9887ec43f10"
+      }
+    },
+    {
+      "id": "pack-077",
+      "split": "heldout",
+      "seed": 118,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-077",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "25b7367402919b72dbb6d9d799db2ba09d9635a3ed03bc9665e635b9ab6d375e",
+        "invoice.pdf": "31c18163da3e8eae72b3a19411446c415cc10aef7e51f2bc336bb9ac5b632ef6",
+        "packing_list.pdf": "79c1e2050bc7235d4940a07a85691289efc872dfaf6f0e327c689e58526962cd",
+        "certificate_of_origin.pdf": "52ece71ae4a4125fe5f7d5cdea8ae05fae41d32ba7be209b92442a30a49f4b65"
+      }
+    },
+    {
+      "id": "pack-078",
+      "split": "heldout",
+      "seed": 119,
+      "clean": false,
+      "seeded_errors": [
+        "R02",
+        "R08",
+        "R09"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 2,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-078",
+        "mode": "road",
+        "direction": "domestic",
+        "incoterm": "FCA",
+        "destination": "US",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "494365405c124e731f0e4915fabae3b7e1c43c5f930a05e76ac539b2b63c55d0",
+        "invoice.pdf": "9a655e649589632a397a0c71048c6646f77a584fb15542c007d2f30eadf5cf83",
+        "packing_list.pdf": "f383a9f3442aad32ae7ef2b99901eb5fe4dba6d48c200744e0e95bc5714ffa75",
+        "certificate_of_origin.pdf": "d1fe8d3701cc50034e80217ccab5a1a8edecf7000dce035fa421c649a1cacddc"
+      }
+    },
+    {
+      "id": "pack-079",
+      "split": "heldout",
+      "seed": 120,
+      "clean": true,
+      "seeded_errors": [],
+      "scan": false,
+      "adversarial": null,
+      "layout": 0,
+      "files": [
+        "air_waybill.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-079",
+        "mode": "air",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": false
+      },
+      "pdf_sha256": {
+        "air_waybill.pdf": "7a9dfa8d504a5024951cd87698cef3f8a2ec71a8dbaaa1e79f36fb26c32aee8d",
+        "invoice.pdf": "52bb8ba2896689c565d0c57b0ed69ea2857e97a52b50a41497e6eff72f2b06df",
+        "packing_list.pdf": "6decd765f44462abf4112fc4a23f8110d0b8dc4f0ee45792705c21b438ea5648",
+        "certificate_of_origin.pdf": "1eb8ba49819834e8f812fff5a614916b0721574b15c142e721938ef135c5abaa"
+      }
+    },
+    {
+      "id": "pack-080",
+      "split": "heldout",
+      "seed": 121,
+      "clean": false,
+      "seeded_errors": [
+        "R02",
+        "R08"
+      ],
+      "scan": false,
+      "adversarial": null,
+      "layout": 1,
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf",
+        "certificate_of_origin.pdf"
+      ],
+      "shipment": {
+        "id": "pack-080",
+        "mode": "sea",
+        "direction": "export",
+        "incoterm": "FCA",
+        "destination": "CA",
+        "requires_coo": false,
+        "containerized": true
+      },
+      "pdf_sha256": {
+        "bill_of_lading.pdf": "18866e1c0282423fd9b7d3b6a07e0f0d0f715d167399397c388b21907bae9ed3",
+        "invoice.pdf": "946ef0be65a36c3e3fb71769c4d07a741c4b86f294d09650ba0f07cdeaec4264",
+        "packing_list.pdf": "e7ebf38d7ee31e9be45448137cefd0b722162a2a55ed97bdf496134baca85a1a",
+        "certificate_of_origin.pdf": "701471ae34d20a7b68102b4127e7cbf8dbcf272eda84681f13aaa42df3af4ef7"
+      }
+    }
+  ]
+}
