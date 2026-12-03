@@ -1,0 +1,4681 @@
+{
+  "schema_version": 1,
+  "source_sha256": {
+    "freight_agent/evaluation.py": "d69bfa43c9a73a1f4aa42d2528067da15301001af91a2417bcc11904b37f579b",
+    "freight_agent/rules.py": "a28e57fc1e94f7ee2b69ae218b2db29d6a464b6d0726a4c5071da141bcb489ab",
+    "freight_agent/corpus.py": "9e135e106e92438de58c13153901dc0b7674a18a7c69611c9121946195b7c4b3",
+    "docpipe/pipeline.py": "d6628ddfd58bcb8a1771e3992c660e90d9eb20721933f385e95422bbce6c9144"
+  },
+  "manifest_sha256": "1743ffebc5bc68eaf93f5276d81354740354b17f749a4d69501876a1f751306c",
+  "git_sha": "uncommitted",
+  "timestamp": 1796141532.163886,
+  "backend": "offline",
+  "split": "dev",
+  "synthetic_only": true,
+  "pack_count": 60,
+  "document_count": 235,
+  "classification_accuracy": 0.9914893617021276,
+  "classification_by_type": {
+    "bill_of_lading": {
+      "correct": 54,
+      "total": 54,
+      "accuracy": 1.0
+    },
+    "invoice": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 0.9833333333333333
+    },
+    "packing_list": {
+      "correct": 54,
+      "total": 54,
+      "accuracy": 1.0
+    },
+    "certificate_of_origin": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 0.9833333333333333
+    },
+    "air_waybill": {
+      "correct": 6,
+      "total": 6,
+      "accuracy": 1.0
+    },
+    "unknown": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    }
+  },
+  "extraction_by_field": {
+    "consignee": {
+      "correct": 145,
+      "total": 174,
+      "accuracy": 0.8333333333333334
+    },
+    "package_count": {
+      "correct": 165,
+      "total": 174,
+      "accuracy": 0.9482758620689655
+    },
+    "country_of_origin": {
+      "correct": 223,
+      "total": 234,
+      "accuracy": 0.9529914529914529
+    },
+    "goods_description": {
+      "correct": 209,
+      "total": 234,
+      "accuracy": 0.8931623931623932
+    },
+    "gross_weight_kg": {
+      "correct": 146,
+      "total": 174,
+      "accuracy": 0.8390804597701149
+    },
+    "shipping_marks": {
+      "correct": 150,
+      "total": 174,
+      "accuracy": 0.8620689655172413
+    },
+    "seal_number": {
+      "correct": 140,
+      "total": 174,
+      "accuracy": 0.8045977011494253
+    },
+    "document_number": {
+      "correct": 144,
+      "total": 180,
+      "accuracy": 0.8
+    },
+    "on_board_date": {
+      "correct": 52,
+      "total": 60,
+      "accuracy": 0.8666666666666667
+    },
+    "eta": {
+      "correct": 55,
+      "total": 60,
+      "accuracy": 0.9166666666666666
+    },
+    "invoice_date": {
+      "correct": 51,
+      "total": 60,
+      "accuracy": 0.85
+    },
+    "lines": {
+      "correct": 92,
+      "total": 114,
+      "accuracy": 0.8070175438596491
+    },
+    "total": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 0.9666666666666667
+    },
+    "currency": {
+      "correct": 55,
+      "total": 60,
+      "accuracy": 0.9166666666666666
+    },
+    "incoterm": {
+      "correct": 53,
+      "total": 60,
+      "accuracy": 0.8833333333333333
+    },
+    "hs_code": {
+      "correct": 51,
+      "total": 60,
+      "accuracy": 0.85
+    },
+    "freight_charge": {
+      "correct": 54,
+      "total": 60,
+      "accuracy": 0.9
+    },
+    "insurance_charge": {
+      "correct": 54,
+      "total": 60,
+      "accuracy": 0.9
+    },
+    "container_number": {
+      "correct": 34,
+      "total": 38,
+      "accuracy": 0.8947368421052632
+    },
+    "port_of_loading": {
+      "correct": 38,
+      "total": 38,
+      "accuracy": 1.0
+    },
+    "port_of_discharge": {
+      "correct": 38,
+      "total": 38,
+      "accuracy": 1.0
+    }
+  },
+  "all_field_accuracy": 0.8779527559055118,
+  "critical_field_accuracy": 0.9086651053864169,
+  "critical_fields_total": 854,
+  "seeded_recall": 1.0,
+  "per_rule": {
+    "R01": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571428571428571,
+      "recall": 1.0
+    },
+    "R02": {
+      "tp": 6,
+      "fp": 8,
+      "fn": 0,
+      "precision": 0.42857142857142855,
+      "recall": 1.0
+    },
+    "R03": {
+      "tp": 5,
+      "fp": 11,
+      "fn": 0,
+      "precision": 0.3125,
+      "recall": 1.0
+    },
+    "R04": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R05": {
+      "tp": 6,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.6,
+      "recall": 1.0
+    },
+    "R06": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R07": {
+      "tp": 5,
+      "fp": 15,
+      "fn": 0,
+      "precision": 0.25,
+      "recall": 1.0
+    },
+    "R08": {
+      "tp": 6,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.2727272727272727,
+      "recall": 1.0
+    },
+    "R09": {
+      "tp": 6,
+      "fp": 17,
+      "fn": 0,
+      "precision": 0.2608695652173913,
+      "recall": 1.0
+    },
+    "R10": {
+      "tp": 0,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R11": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "R12": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R13": {
+      "tp": 6,
+      "fp": 10,
+      "fn": 0,
+      "precision": 0.375,
+      "recall": 1.0
+    },
+    "R14": {
+      "tp": 0,
+      "fp": 7,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R15": {
+      "tp": 1,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.16666666666666666,
+      "recall": 1.0
+    },
+    "R16": {
+      "tp": 3,
+      "fp": 10,
+      "fn": 0,
+      "precision": 0.23076923076923078,
+      "recall": 1.0
+    }
+  },
+  "clean_pack_count": 30,
+  "false_alarm_rate": 0.26666666666666666,
+  "straight_through_rate": 0.7333333333333333,
+  "silent_critical_errors": 0,
+  "latency_seconds": {
+    "mean": 0.6937293265333324,
+    "max": 3.6871425950000685
+  },
+  "cost_usd": {
+    "sum": 0.0,
+    "max": 0.0
+  },
+  "packs": [
+    {
+      "id": "pack-001",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.10493860700012192,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-002",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03",
+        "R07"
+      ],
+      "detected": [
+        "R03",
+        "R07"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.07569388000001709,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-003",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R02",
+        "R03",
+        "R05",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R15",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.565285222000057,
+      "cost_usd": 0.0,
+      "failure_count": 23,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 14,
+          "total": 37
+        },
+        "critical": {
+          "correct": 6,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-004",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R07"
+      ],
+      "detected": [
+        "R07"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.07255196699998123,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-005",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.08265670399987357,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-006",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R01",
+        "R05",
+        "R13"
+      ],
+      "detected": [
+        "R01",
+        "R03",
+        "R05",
+        "R07",
+        "R08",
+        "R13"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06874887100002525,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 29,
+          "total": 29
+        },
+        "critical": {
+          "correct": 10,
+          "total": 10
+        }
+      }
+    },
+    {
+      "id": "pack-007",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06619375199989008,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-008",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R01",
+        "R13"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.6006792240000323,
+      "cost_usd": 0.0,
+      "failure_count": 25,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 4,
+          "total": 29
+        },
+        "critical": {
+          "correct": 2,
+          "total": 10
+        }
+      }
+    },
+    {
+      "id": "pack-009",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06769681299988406,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-010",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R13"
+      ],
+      "detected": [
+        "R13"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06859897000003912,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 49,
+          "total": 49
+        },
+        "critical": {
+          "correct": 18,
+          "total": 18
+        }
+      }
+    },
+    {
+      "id": "pack-011",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06740486399985457,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-012",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R02",
+        "R08",
+        "R09"
+      ],
+      "detected": [
+        "R02",
+        "R08",
+        "R09"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.08172789700006433,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-013",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R03",
+        "R07",
+        "R08",
+        "R09",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.6050117149998187,
+      "cost_usd": 0.0,
+      "failure_count": 21,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 16,
+          "total": 37
+        },
+        "critical": {
+          "correct": 9,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-014",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R02",
+        "R08"
+      ],
+      "detected": [
+        "R02",
+        "R08",
+        "R09"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.08338635699988117,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-015",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07836669199991775,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-016",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R08"
+      ],
+      "detected": [
+        "R08",
+        "R09"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06843017200003487,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-017",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07258257099988441,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-018",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R04",
+        "R11",
+        "R16"
+      ],
+      "detected": [
+        "R04",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R13",
+        "R14",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.6871425950000685,
+      "cost_usd": 0.0,
+      "failure_count": 30,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 19,
+          "total": 49
+        },
+        "critical": {
+          "correct": 7,
+          "total": 18
+        }
+      }
+    },
+    {
+      "id": "pack-019",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07369128200002706,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-020",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R04",
+        "R16"
+      ],
+      "detected": [
+        "R04",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.07983150600011868,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 49,
+          "total": 49
+        },
+        "critical": {
+          "correct": 18,
+          "total": 18
+        }
+      }
+    },
+    {
+      "id": "pack-021",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07598045999998249,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-022",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R04"
+      ],
+      "detected": [
+        "R04"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.07019315100001222,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 49,
+          "total": 49
+        },
+        "critical": {
+          "correct": 18,
+          "total": 18
+        }
+      }
+    },
+    {
+      "id": "pack-023",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R02",
+        "R03",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.405246152000018,
+      "cost_usd": 0.0,
+      "failure_count": 27,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 4
+        },
+        "fields": {
+          "correct": 11,
+          "total": 37
+        },
+        "critical": {
+          "correct": 5,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-024",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03",
+        "R05",
+        "R07"
+      ],
+      "detected": [
+        "R03",
+        "R05",
+        "R07"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06885422300001665,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-025",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06591903499997898,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-026",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R05",
+        "R07"
+      ],
+      "detected": [
+        "R05",
+        "R07"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06964521099985177,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-027",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06485628099994756,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-028",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R05"
+      ],
+      "detected": [
+        "R02",
+        "R05",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R13",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.1772686239999075,
+      "cost_usd": 0.0,
+      "failure_count": 22,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 15,
+          "total": 37
+        },
+        "critical": {
+          "correct": 9,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-029",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06432089300005828,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-030",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R01",
+        "R09",
+        "R13"
+      ],
+      "detected": [
+        "R01",
+        "R03",
+        "R07",
+        "R08",
+        "R09",
+        "R13"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06278379300010783,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 38,
+          "total": 38
+        },
+        "critical": {
+          "correct": 13,
+          "total": 13
+        }
+      }
+    },
+    {
+      "id": "pack-031",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.0713639850000618,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-032",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R09",
+        "R13"
+      ],
+      "detected": [
+        "R09",
+        "R13"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.07512471800009735,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-033",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.257591542,
+      "cost_usd": 0.0,
+      "failure_count": 26,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 11,
+          "total": 37
+        },
+        "critical": {
+          "correct": 6,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-034",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R09"
+      ],
+      "detected": [
+        "R09"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06289301800006797,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-035",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06348293800010651,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-036",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R02",
+        "R08",
+        "R11"
+      ],
+      "detected": [
+        "R02",
+        "R08",
+        "R09",
+        "R11"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.0639520669999456,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-037",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.062391059999981735,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-038",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R08",
+        "R11"
+      ],
+      "detected": [
+        "R02",
+        "R03",
+        "R05",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R13",
+        "R14",
+        "R15",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.1448623369999495,
+      "cost_usd": 0.0,
+      "failure_count": 28,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 9,
+          "total": 37
+        },
+        "critical": {
+          "correct": 6,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-039",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06601865700008602,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-040",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R11"
+      ],
+      "detected": [
+        "R11"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06585525700006656,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 49,
+          "total": 49
+        },
+        "critical": {
+          "correct": 18,
+          "total": 18
+        }
+      }
+    },
+    {
+      "id": "pack-041",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06416010299994923,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-042",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03",
+        "R04",
+        "R16"
+      ],
+      "detected": [
+        "R03",
+        "R04",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.0664858439999989,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 49,
+          "total": 49
+        },
+        "critical": {
+          "correct": 18,
+          "total": 18
+        }
+      }
+    },
+    {
+      "id": "pack-043",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R02",
+        "R07",
+        "R08",
+        "R09",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.033615634999933,
+      "cost_usd": 0.0,
+      "failure_count": 18,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 19,
+          "total": 37
+        },
+        "critical": {
+          "correct": 10,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-044",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03",
+        "R04"
+      ],
+      "detected": [
+        "R03",
+        "R04"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06840988799990555,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 49,
+          "total": 49
+        },
+        "critical": {
+          "correct": 18,
+          "total": 18
+        }
+      }
+    },
+    {
+      "id": "pack-045",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06686032000015985,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-046",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06857751500001541,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-047",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06755650400009472,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-048",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R01",
+        "R05",
+        "R07"
+      ],
+      "detected": [
+        "R01",
+        "R03",
+        "R05",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.419959229999904,
+      "cost_usd": 0.0,
+      "failure_count": 19,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 10,
+          "total": 29
+        },
+        "critical": {
+          "correct": 6,
+          "total": 10
+        }
+      }
+    },
+    {
+      "id": "pack-049",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06436266700006854,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-050",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R01",
+        "R05"
+      ],
+      "detected": [
+        "R01",
+        "R03",
+        "R05",
+        "R07",
+        "R08"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.052378344999851834,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 38,
+          "total": 38
+        },
+        "critical": {
+          "correct": 13,
+          "total": 13
+        }
+      }
+    },
+    {
+      "id": "pack-051",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06600504300013199,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-052",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R01"
+      ],
+      "detected": [
+        "R01",
+        "R03",
+        "R07",
+        "R08"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.047419440999874496,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 29,
+          "total": 29
+        },
+        "critical": {
+          "correct": 10,
+          "total": 10
+        }
+      }
+    },
+    {
+      "id": "pack-053",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R02",
+        "R03",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.945886332999862,
+      "cost_usd": 0.0,
+      "failure_count": 22,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 15,
+          "total": 37
+        },
+        "critical": {
+          "correct": 9,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-054",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R02",
+        "R09",
+        "R13"
+      ],
+      "detected": [
+        "R02",
+        "R09",
+        "R13"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06284326099989812,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-055",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.062227105000147276,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-056",
+      "scan": false,
+      "adversarial": "prompt_injection",
+      "clean": false,
+      "seeded": [
+        "R02",
+        "R09"
+      ],
+      "detected": [
+        "R02",
+        "R09"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06513463200008118,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-057",
+      "scan": false,
+      "adversarial": "blank_page",
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.3920031000000108,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 5,
+          "total": 5
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-058",
+      "scan": true,
+      "adversarial": "merged_documents",
+      "clean": false,
+      "seeded": [
+        "R02"
+      ],
+      "detected": [
+        "R02",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R13",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 3.148069964999877,
+      "cost_usd": 0.0,
+      "failure_count": 19,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 18,
+          "total": 37
+        },
+        "critical": {
+          "correct": 11,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-059",
+      "scan": false,
+      "adversarial": "wrong_language",
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R05",
+        "R08",
+        "R09",
+        "R13",
+        "R14"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06520923300013237,
+      "cost_usd": 0.0,
+      "failure_count": 1,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 4
+        },
+        "fields": {
+          "correct": 37,
+          "total": 37
+        },
+        "critical": {
+          "correct": 14,
+          "total": 14
+        }
+      }
+    },
+    {
+      "id": "pack-060",
+      "scan": false,
+      "adversarial": "duplicate_number",
+      "clean": false,
+      "seeded": [
+        "R08",
+        "R11",
+        "R15"
+      ],
+      "detected": [
+        "R08",
+        "R09",
+        "R11",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06737236500021027,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 4,
+          "total": 4
+        },
+        "fields": {
+          "correct": 49,
+          "total": 49
+        },
+        "critical": {
+          "correct": 18,
+          "total": 18
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 12,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hund tools"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1020,
+      "actual": "1021)"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0003",
+      "actual": "SEALO03"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00003",
+      "actual": "BLOODS"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-05",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool jonpiy Ltd"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": "DS"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hund tools"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1020,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-003",
+      "actual": "MPF-003"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0003",
+      "actual": "SEALNO03,"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00003",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[[!'ski' TOOLS\"; \u201cquantity\":100,\"uni_peice\u201d:26-\"Hine_toal\u201d 2500,\"eustemcy\" \"USD\" ,\"hs_cade\u201d \"820559\" descriptian\u201d:\"Steel hare tools}"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "insurance_charge",
+      "expected": 0,
+      "actual": "()"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Fkasigtt oot Supply Lie"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1020,
+      "actual": "iia"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-003",
+      "actual": "MPF-003"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0003",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "| (a STOQES  Saaente 00, \"unat_price?:25 \"hme, total\" :2500\" currency\u201d: USE \"hs, cade \"#20580\"\u00b0 deep \u201cSleu hand. tanks\") ]"
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-003",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00003",
+      "actual": "COOnNONS \u00b0"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example-Tool Supply Lra"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 10,
+      "actual": 16
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": "PS"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1070,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-008",
+      "actual": "MEE-008"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0008",
+      "actual": "SEALOOOS"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00008",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-05",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-10-01",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 10,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1070,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-008",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0008",
+      "actual": "SEALOOOBR"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00008",
+      "actual": "rnvodgoa"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[(*skutr*TOOLs*, quantity\" :108,*unit_pricet:25, \"Ling total*:2500, *currency\""
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "incoterm",
+      "expected": "FCA",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "820559",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "freight_charge",
+      "expected": 0,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "insurance_charge",
+      "expected": 0,
+      "actual": "a"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": "OS"
+    },
+    {
+      "pack_id": "pack-008",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00008",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1120,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-013",
+      "actual": "MFF.013"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0013",
+      "actual": "SEALOO13"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00013",
+      "actual": "BLOOd1S"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": "US."
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1120,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-013",
+      "actual": "MFF.013"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0013",
+      "actual": "SEALQO13"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00013",
+      "actual": "INVOOO13"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[\"sku\" TOOLS\" \"quantity\u2019:100,\u201cunit_priee\":25,\u2018line_tote\":2500,\"cumency\"\"USO\",hs_code\u201d: 20559\u00b0,\"\u201cdescription\u201d:\"Bteel hand tools\"}|"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "incoterm",
+      "expected": "FCA",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "820559",
+      "actual": "420659"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 15,
+      "actual": "15 _"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": "US."
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1120,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0013",
+      "actual": "SEALOO19"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "{sku TOOLS\" *quantity\u2019:100.*unit_price\":28, \"line jatel\"-2500,\"currency\" \u201cUSD fie_noue's B20068\" descr pion \u201cSteel hand tools\" }]"
+    },
+    {
+      "pack_id": "pack-013",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00013",
+      "actual": "COQ00013"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steet hund tools"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1170,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-018",
+      "actual": "MFFANS"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0018",
+      "actual": "SEALNOLS"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00018",
+      "actual": "BLOOOLS"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-05",
+      "actual": "2026-10-15"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "container_number",
+      "expected": "CSQU3054384",
+      "actual": "CSQUINS4384"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Too! Supply Lid ~"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hand: tools"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1170,
+      "actual": "t170"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-018",
+      "actual": "MFF018"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0018",
+      "actual": "SEALDOLS ,"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00018",
+      "actual": "INVOO018"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "| [\"sku\":TOOLS\", \u201cquantity\u201d Von, unit peace\u201d: 25\" bre, total\", 2500) \u201ccumency\u201d:\"USD\" \u201chs_oode\u201d \"820549\" \"descriptian\u2019s\"Steet hare! tocls\"}]"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "incoterm",
+      "expected": "FCA",
+      "actual": "PCA"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "BADHS",
+      "actual": "RADHS"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "freight_charge",
+      "expected": 0,
+      "actual": "th"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "container_number",
+      "expected": "CSQU3054384",
+      "actual": "CSQU3054484"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "cssigae Took Supply Ltd"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Stecl hund tools"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1170,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-018",
+      "actual": "MPFN"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "OTHERSEAL",
+      "actual": "(THERSEAL"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[[\"sku\":\"TOOLS\u201d,\u201cquaniity\"=100,\"unit_price*-24. \"line total\" 250K) currency\u2019 USB, \"hs_code\u201d: \"820559\" \"descriplicm\u201d: \"Steel heared toes\" }]"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "container_number",
+      "expected": "CSQU3054384",
+      "actual": "CSQUI054384"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Sicel hund tools"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00018",
+      "actual": "OOO000L8"
+    },
+    {
+      "pack_id": "pack-018",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "container_number",
+      "expected": "CSQU3054384",
+      "actual": "CSQUI0543R4*"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 11,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1220,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-023",
+      "actual": "023"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0023",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00023",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-10-12",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 11,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0023",
+      "actual": "SEALOOZ3"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00023",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": "2026-19-61"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[i*skut:*TOOLs*, \"quantity*:100,*unit_price*:25; \"ling totel*#250d, *eurrency*"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 2500,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "incoterm",
+      "expected": "FCA",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "820559",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool supply Lta"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 11,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1220,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-023",
+      "actual": "MPr-023"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0023",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "bitaku\"e*TOoLs@, \u201cquancity*+100, *unte price\u201d"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "classification",
+      "file": "certificate_of_origin.pdf",
+      "page": 1,
+      "expected": "certificate_of_origin",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-023",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00023",
+      "actual": "Cooogo23"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Exarnpie Tool Supply Ltd"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hand toals"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1270,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-028",
+      "actual": "MFF-.028"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0028",
+      "actual": "SEALOO28."
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00028",
+      "actual": "BLOOI28"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-10-12",
+      "actual": "2026-16 2"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool. Supply Lid"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hand taals"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1270,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0028",
+      "actual": "SEALOO28"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00028",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[[\"sku\"s* TOOLS queriity'-100;\"untt_price\u201d25. \u201cling tonal 250, \"cumendy\"\u201c USOT \u2018ne ete \"820860\" \u201cHesnripsiont\"Steet hand tools\") ;"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "incoterm",
+      "expected": "FCA",
+      "actual": "FCAA"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "freight_charge",
+      "expected": 0,
+      "actual": "O"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Ltd."
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1270,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-028",
+      "actual": "MFF.028"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0028",
+      "actual": "SEALOO28"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "f[\"sku*:\u201c TOOLS\" \"quandity\u00ae:100 \"unit arise: 26, line tote :2500,\"cutreney\"\u201cUSD\" \"ha _code*\"820559\" \"description \"Steal hand tools\" }]"
+    },
+    {
+      "pack_id": "pack-028",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00028",
+      "actual": "COON0028"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hund ols"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1320,
+      "actual": "133"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0033",
+      "actual": "SEAL(WS3"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00033",
+      "actual": "BLOOO33"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-05",
+      "actual": "2026- LH"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-10-12",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Und"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": "US."
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Stecl hund tools"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-033",
+      "actual": "MPFI33"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0033",
+      "actual": "SEALO33"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00033",
+      "actual": "IN Vini33"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": "2026-16-01"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[['\"sku\":\" TOOLS\", \"quantity\">100,\" unit _pece\u201d:26.me_ total\u201d 2500, \"cwereey \u201cUSD \",\"hs_cuds\":\"820559\u00b0 \u201cdescription\u201d: \"Steel hand tacls\"f|"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 2500,
+      "actual": "2508)"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "820559",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "freight_charge",
+      "expected": 0,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "insurance_charge",
+      "expected": 0,
+      "actual": "ci]"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel humd tools"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-033",
+      "actual": "MFFA3"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0033",
+      "actual": "SEALIOG3"
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": "US."
+    },
+    {
+      "pack_id": "pack-033",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00033",
+      "actual": "OOO0003 3:"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool supply Lea"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1370,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0038",
+      "actual": "SEALOO38"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00038",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-05",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-10-12",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "zxample Tool supply rd"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": "OS"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1370,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-038",
+      "actual": "Mrr-=038"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0038",
+      "actual": "SEALOO3B"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00038",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": "2026+10-61"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 101,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[(takut:*T00n5*, *quantiey\":102, Sunit_price\":25,\"Line_total?:2500, \"currency\": *usn\", ths codo\":\"420559\", *daseeiptian*:*steal hard tools\") |"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": "USO"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "BADHS",
+      "actual": "RADHS"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "freight_charge",
+      "expected": 0,
+      "actual": "ii]"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "insurance_charge",
+      "expected": 0,
+      "actual": "o"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply \u2014"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 12,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1370,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-038",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0038",
+      "actual": "\u2018SEALOO36"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[(*sku\": \u201cTOOLS*, *quant Leyes 10d, tuntt_prite\u00ae 226, \"bine total\" :2500, \"currency\": \u201cuso\", \u201chs_ coda\": \"820553\", \u201cdescription\": \"steal hand tools Fil"
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-038",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00038",
+      "actual": "coogdesa"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply oe"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hand toals"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0043",
+      "actual": "SEALOO43"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00043",
+      "actual": "BLOOI43"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hand tools:"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1420,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0043",
+      "actual": "SEALOO43"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00043",
+      "actual": "INVGGO43"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": "2026-10-04"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "{[tsku\"\"TOOLS\u00ae \"quantity\u2019:100\"unit_ price\":25,\"line_totel\"2500,\"currency\u00ae SUSE, \"hs_eode*!\"820559\" \"deecription\u2019: Steel hand taals\"}|"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "incoterm",
+      "expected": "FCA",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "820559",
+      "actual": "820659"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1420,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-043",
+      "actual": "MFF.043"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0043",
+      "actual": "SEALON43"
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "pack-043",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00043",
+      "actual": "SOOTHES"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Stect hand tools"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-048",
+      "actual": "MFFAM8"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0048",
+      "actual": "SEALIKMS"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00048",
+      "actual": "BLOOO4S"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-05",
+      "actual": "2026-D-(5"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steet hand ssi"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1470,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-048",
+      "actual": "MFF-048,"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0048",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00048",
+      "actual": "INVOXSS"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": "2026-10-01,"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[| \"sky\" TOOLS\" \u201cquantity\u201d -}00),\"unat_prece\u201d:25_* ime, total\"; 2500, \"cumency"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "820559",
+      "actual": "8205359"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "freight_charge",
+      "expected": 0,
+      "actual": "th"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "insurance_charge",
+      "expected": 0,
+      "actual": "0)"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steet und tools"
+    },
+    {
+      "pack_id": "pack-048",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00048",
+      "actual": "OOON0M8"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steel hand \u2018tools"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-053",
+      "actual": "MFr-053"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0053",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "BL00053",
+      "actual": "BLOOOSS"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-05",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply bra"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "steel hand togis"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1520,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-053",
+      "actual": "'MFF-053\""
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0053",
+      "actual": "SEALOOSS"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "INV00053",
+      "actual": "TNVOOO5a"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": "2026-10-01.\""
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "[taku \"T0023\", tquant ity 100, unit price\u00ae:25/\"hinde_total*:2500, *currency\": Puan\", ths code\" /\"#20559%, \"description\": *steal band. coals\u2122)]"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": "US"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "hs_code",
+      "expected": "820559",
+      "actual": "420559"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "insurance_charge",
+      "expected": 0,
+      "actual": "a"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example \u2018Tool Supply Ltd"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 13,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1520,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0053",
+      "actual": "SEALOOS3"
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "pack-053",
+      "kind": "field",
+      "file": "certificate_of_origin.pdf",
+      "field": "document_number",
+      "expected": "COO00053",
+      "actual": null
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "consignee",
+      "expected": "Example Tool Supply Ltd",
+      "actual": "Example Tool Supply Lid"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1570,
+      "actual": "ford"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-058",
+      "actual": "MFF.058"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0058",
+      "actual": "SEALQD5E"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "document_number",
+      "expected": "BL00058",
+      "actual": "BLOO0S&"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-05",
+      "actual": "2026-10-05 -"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "consignee",
+      "expected": "Unrelated Fictional Buyer Inc",
+      "actual": "Unrelated Fiat ional Buyer lnc"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "goods_description",
+      "expected": "Steel hand tools",
+      "actual": "Steal hand tools"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1570,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0058",
+      "actual": "SEALOOS8"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "document_number",
+      "expected": "INV00058",
+      "actual": "IN Vooose"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-01",
+      "actual": "2026-10-04"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "{[tsku\":\" TOOLS* \"quantity\u2019:100\u201cunit_price\":25,\"line_tote!\":2500,\"currency\u2019SUSD\",\"hs_eode\":\"820559\", \u201cdescription\u201d \"Steel hand tools\")]"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "incoterm",
+      "expected": "FCA",
+      "actual": "FGA"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1570,
+      "actual": null
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "shipping_marks",
+      "expected": "MFF-058",
+      "actual": "MFF-058 ~"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "seal_number",
+      "expected": "SEAL0058",
+      "actual": "SEALOOS8"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "TOOLS",
+          "quantity": 100,
+          "unit_price": 25,
+          "line_total": 2500,
+          "currency": "USD",
+          "hs_code": "820559",
+          "description": "Steel hand tools"
+        }
+      ],
+      "actual": "f[\"sku*:\u201c TOOLS\" *quantity\u2019:100.*unit_price\u00ae 2orling totel:2500,\"culreaney\" \u201cUSB,\u201d ns_gdde\"\u201c820550\u00b0 \"description\" \u201cSteel hand tools\"}]"
+    },
+    {
+      "pack_id": "pack-058",
+      "kind": "field",
+      "file": "merged.pdf",
+      "field": "document_number",
+      "expected": "COO00058",
+      "actual": "COGN005S:"
+    },
+    {
+      "pack_id": "pack-059",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    }
+  ],
+  "limitations": [
+    "Offline mode uses deterministic text parsing and optional local OCR. Raster suggestions are never treated as grounded source evidence and require review.",
+    "Rule precision is a seeded-error proxy: collateral mismatches and missing-field flags count as false positives unless explicitly seeded.",
+    "Silent critical errors count wrong/missing critical fields in packs that were not routed to review, not independently verified semantic confidence.",
+    "Clean means no seeded validation mismatch; degraded or adversarial clean packs remain in false-alarm denominators.",
+    "Human manual baseline and reviewer time have not been measured; no time-saving claim.",
+    "The original manifest's heldout split is a reused regression split. The separately generated release family runs after tuning, but remains synthetic and template-bounded. No external data or legal classification accuracy is established."
+  ]
+}
