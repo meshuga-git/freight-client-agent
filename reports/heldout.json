@@ -1,0 +1,3759 @@
+{
+  "schema_version": 1,
+  "source_sha256": {
+    "freight_agent/evaluation.py": "d69bfa43c9a73a1f4aa42d2528067da15301001af91a2417bcc11904b37f579b",
+    "freight_agent/rules.py": "a28e57fc1e94f7ee2b69ae218b2db29d6a464b6d0726a4c5071da141bcb489ab",
+    "freight_agent/corpus.py": "9e135e106e92438de58c13153901dc0b7674a18a7c69611c9121946195b7c4b3",
+    "docpipe/pipeline.py": "d6628ddfd58bcb8a1771e3992c660e90d9eb20721933f385e95422bbce6c9144"
+  },
+  "manifest_sha256": "508e0b2f6255eb5353f8424a05ae5242f3a289b11dfcf59be22392f31b36973f",
+  "git_sha": "uncommitted",
+  "timestamp": 1796141519.6797178,
+  "backend": "offline",
+  "split": "heldout",
+  "synthetic_only": true,
+  "pack_count": 80,
+  "document_count": 240,
+  "classification_accuracy": 1.0,
+  "classification_by_type": {
+    "bill_of_lading": {
+      "correct": 80,
+      "total": 80,
+      "accuracy": 1.0
+    },
+    "invoice": {
+      "correct": 80,
+      "total": 80,
+      "accuracy": 1.0
+    },
+    "packing_list": {
+      "correct": 80,
+      "total": 80,
+      "accuracy": 1.0
+    }
+  },
+  "extraction_by_field": {
+    "consignee": {
+      "correct": 224,
+      "total": 240,
+      "accuracy": 0.9333333333333333
+    },
+    "package_count": {
+      "correct": 225,
+      "total": 240,
+      "accuracy": 0.9375
+    },
+    "gross_weight_kg": {
+      "correct": 225,
+      "total": 240,
+      "accuracy": 0.9375
+    },
+    "goods_description": {
+      "correct": 228,
+      "total": 240,
+      "accuracy": 0.95
+    },
+    "country_of_origin": {
+      "correct": 227,
+      "total": 240,
+      "accuracy": 0.9458333333333333
+    },
+    "seal_number": {
+      "correct": 225,
+      "total": 240,
+      "accuracy": 0.9375
+    },
+    "shipping_marks": {
+      "correct": 234,
+      "total": 240,
+      "accuracy": 0.975
+    },
+    "document_number": {
+      "correct": 147,
+      "total": 160,
+      "accuracy": 0.91875
+    },
+    "on_board_date": {
+      "correct": 75,
+      "total": 80,
+      "accuracy": 0.9375
+    },
+    "eta": {
+      "correct": 78,
+      "total": 80,
+      "accuracy": 0.975
+    },
+    "invoice_date": {
+      "correct": 75,
+      "total": 80,
+      "accuracy": 0.9375
+    },
+    "total": {
+      "correct": 75,
+      "total": 80,
+      "accuracy": 0.9375
+    },
+    "lines": {
+      "correct": 148,
+      "total": 160,
+      "accuracy": 0.925
+    },
+    "currency": {
+      "correct": 80,
+      "total": 80,
+      "accuracy": 1.0
+    }
+  },
+  "all_field_accuracy": 0.9441666666666667,
+  "critical_field_accuracy": 0.9416666666666667,
+  "critical_fields_total": 960,
+  "seeded_recall": 0.975,
+  "per_rule": {
+    "R01": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R02": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R03": {
+      "tp": 20,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.8695652173913043,
+      "recall": 1.0
+    },
+    "R04": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R05": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R06": {
+      "tp": 0,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R07": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R08": {
+      "tp": 0,
+      "fp": 7,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R09": {
+      "tp": 0,
+      "fp": 6,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R10": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R11": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R12": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R13": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R14": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R15": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R16": {
+      "tp": 19,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.95
+    }
+  },
+  "clean_pack_count": 40,
+  "false_alarm_rate": 0.2,
+  "straight_through_rate": 0.8,
+  "silent_critical_errors": 0,
+  "latency_seconds": {
+    "mean": 0.49311032970001917,
+    "max": 2.8689349030000812
+  },
+  "cost_usd": {
+    "sum": 0.0,
+    "max": 0.0
+  },
+  "packs": [
+    {
+      "id": "release-001",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.277665156000012,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-002",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06543164300001081,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-003",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06826125700013108,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-004",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05553588399993714,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-005",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05209379300004002,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-006",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.396745471000031,
+      "cost_usd": 0.0,
+      "failure_count": 27,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 3,
+          "total": 30
+        },
+        "critical": {
+          "correct": 0,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-007",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.049681314000054044,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-008",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.057748006999872814,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-009",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07284625000011147,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-010",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.0681369359999735,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-011",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 1.8354000669999095,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-012",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05047212700014825,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-013",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.052452822000077504,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-014",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.052180710999891744,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-015",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04914466400009587,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-016",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R08",
+        "R09"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.178780330999871,
+      "cost_usd": 0.0,
+      "failure_count": 2,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 28,
+          "total": 30
+        },
+        "critical": {
+          "correct": 11,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-017",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.0475368410000101,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-018",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05191199899991261,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-019",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06269687600001816,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-020",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05899026300016885,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-021",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.8689349030000812,
+      "cost_usd": 0.0,
+      "failure_count": 26,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 4,
+          "total": 30
+        },
+        "critical": {
+          "correct": 1,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-022",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.052593032000004314,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-023",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.050186449999955585,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-024",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04964899900005548,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-025",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06313628299994889,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-026",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.44966942200017,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-027",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.07270428000015272,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-028",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06365211199999976,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-029",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.052576947000034124,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-030",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.0568706840001596,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-031",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.173612263999985,
+      "cost_usd": 0.0,
+      "failure_count": 1,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 29,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-032",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05022565800004486,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-033",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04950506700015467,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-034",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04842801200015856,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-035",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06987196299996867,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-036",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R02",
+        "R03",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.379496429000028,
+      "cost_usd": 0.0,
+      "failure_count": 22,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 8,
+          "total": 30
+        },
+        "critical": {
+          "correct": 4,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-037",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06656470699999772,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-038",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06681335899997976,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-039",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05215144099997815,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-040",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07679255500011095,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-041",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.3680395830001544,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-042",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.055027472000119815,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-043",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05277109200005725,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-044",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05441619199996239,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-045",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05418707600006201,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-046",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.1609191329998794,
+      "cost_usd": 0.0,
+      "failure_count": 1,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 29,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-047",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05256594299999051,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-048",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04730030800010354,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-049",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.046213237999836565,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-050",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04817114899992703,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-051",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.242123467000056,
+      "cost_usd": 0.0,
+      "failure_count": 28,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 3,
+          "total": 30
+        },
+        "critical": {
+          "correct": 0,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-052",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04773819199999707,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-053",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05183943499991983,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-054",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04761620200019934,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-055",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05104920200005836,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-056",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 1.7613872990000345,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-057",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05068722999999409,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-058",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04951476399992316,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-059",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06459062099997936,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-060",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04833905600003163,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-061",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.2319035109999277,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-062",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05300798300004317,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-063",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04718019500000992,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-064",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04937094799993247,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-065",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05066586299994924,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-066",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R02",
+        "R03",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.2213118419999773,
+      "cost_usd": 0.0,
+      "failure_count": 24,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 6,
+          "total": 30
+        },
+        "critical": {
+          "correct": 2,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-067",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06458376600016891,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-068",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07103271999994831,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-069",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.056501879999814264,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-070",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.045360663000110435,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-071",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R08",
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.2666436070001055,
+      "cost_usd": 0.0,
+      "failure_count": 1,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 29,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-072",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05257064299985359,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-073",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.049541522000026816,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-074",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05115488599994933,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-075",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.0487259129999984,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-076",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R14"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 2.099458350000077,
+      "cost_usd": 0.0,
+      "failure_count": 3,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 27,
+          "total": 30
+        },
+        "critical": {
+          "correct": 10,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-077",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.046729508999987956,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-078",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04575739799997791,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-079",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05889470700003585,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "id": "release-080",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06678683700010879,
+      "cost_usd": 0.0,
+      "failure_count": 0,
+      "scored_counts": {
+        "classification": {
+          "correct": 3,
+          "total": 3
+        },
+        "fields": {
+          "correct": 30,
+          "total": 30
+        },
+        "critical": {
+          "correct": 12,
+          "total": 12
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 83",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 92,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2188,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ1678",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0006",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-07-19",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 83",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 92,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2188,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ1678",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-973",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0006",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-07-19",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 4192,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX006",
+          "quantity": 16,
+          "unit_price": 262
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 83",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 94,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2188,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ1678",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-973",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX006",
+          "quantity": 16
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX016",
+          "quantity": 12,
+          "unit_price": 274
+        }
+      ],
+      "actual": "({\"sku\":\"MxX016\",\u201cquantity\":12,\"unit_price\":274}]"
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 85",
+      "actual": "Goiden Valley Distribution 85"
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 75",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 87,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 403,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ4693",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-298",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0021",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-08-16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 75",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 87,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 403,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ4693",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0021",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-08-16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 1640,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX021",
+          "quantity": 40,
+          "unit_price": 41
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 75",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 87,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 403,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ4693",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-298",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX021",
+          "quantity": 40
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0031",
+      "actual": "!-0031"
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 80",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 16,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1659,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ1450",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0036",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-07-20",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-07-24",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 80",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 16,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1659,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ1450",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0036",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-07-20",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 7456,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX036",
+          "quantity": 32,
+          "unit_price": 233
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 80",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 16,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1659,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ1450",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX036",
+          "quantity": 32
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0046",
+      "actual": "|-0046"
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 38,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1988,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ2796",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0051",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-08-31",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-09-04",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 38,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1988,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ2796",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-923",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0051",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-08-31",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 456,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX051",
+          "quantity": 8,
+          "unit_price": 57
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 38,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1988,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "EX0050",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX051",
+          "quantity": 8
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "missed_seeded_rule",
+      "rule_id": "R16"
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Stone Ridge Distribution 41",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 14,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ3326",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0066",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-03-24",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Stone Ridge Distribution 41",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 14,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ3326",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-116",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0066",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-03-24",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 1443,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX066",
+          "quantity": 13,
+          "unit_price": 111
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Stone Ridge Distribution 41",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 16,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ3326",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX066",
+          "quantity": 13
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX071",
+          "quantity": 7
+        }
+      ],
+      "actual": "{{\u201dsku\u201d:\"MX071[\",\"quantity\":7 }]"
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Wool blankets",
+      "actual": "Woo! blankets"
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0076",
+      "actual": "|-0076"
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Wool blankets",
+      "actual": "Woo! blankets"
+    }
+  ],
+  "limitations": [
+    "Offline mode uses deterministic text parsing and optional local OCR. Raster suggestions are never treated as grounded source evidence and require review.",
+    "Rule precision is a seeded-error proxy: collateral mismatches and missing-field flags count as false positives unless explicitly seeded.",
+    "Silent critical errors count wrong/missing critical fields in packs that were not routed to review, not independently verified semantic confidence.",
+    "Clean means no seeded validation mismatch; degraded or adversarial clean packs remain in false-alarm denominators.",
+    "Human manual baseline and reviewer time have not been measured; no time-saving claim.",
+    "The original manifest's heldout split is a reused regression split. The separately generated release family runs after tuning, but remains synthetic and template-bounded. No external data or legal classification accuracy is established."
+  ]
+}

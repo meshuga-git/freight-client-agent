@@ -1,0 +1,473 @@
+{
+  "summary": {
+    "ready": 9,
+    "escalated": 11,
+    "routing_matches": 19,
+    "expected_ready": 8,
+    "expected_escalated": 12,
+    "packs": 20,
+    "errors": 1,
+    "exports_before_confirmation": 0,
+    "review_required_packs_exported": 1,
+    "average_create_upload_process_sec": 0.13677498315001912,
+    "average_api_cost_usd": 0.0,
+    "targeted_probes_passed": 10,
+    "targeted_probes": 11
+  },
+  "pack_cases": [
+    {
+      "case": "pack-061",
+      "expected": "Ready",
+      "actual": "Ready",
+      "passed": true,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.16128492100006042,
+      "failed_rule_severities": {},
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-062",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Needs review",
+      "seconds_create_upload_process": 0.12816705399995953,
+      "failed_rule_severities": {
+        "R11": "Major",
+        "R16": "Minor"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-063",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Blocked",
+      "seconds_create_upload_process": 0.2653545190000841,
+      "failed_rule_severities": {
+        "R01": "Critical",
+        "R02": "Critical",
+        "R03": "Critical",
+        "R06": "Critical",
+        "R07": "Major",
+        "R08": "Major",
+        "R09": "Major",
+        "R13": "Major",
+        "R14": "Major",
+        "R15": "Major",
+        "EXTRACT:e98c71be-ba83-4752-a0fe-2baa48c6cace:0": "Critical",
+        "EXTRACT:e98c71be-ba83-4752-a0fe-2baa48c6cace:1": "Critical",
+        "CLASSIFY:e98c71be-ba83-4752-a0fe-2baa48c6cace": "Critical",
+        "EXTRACT:fc11c7e6-b306-4067-9607-9946300b2437:0": "Critical",
+        "EXTRACT:fc11c7e6-b306-4067-9607-9946300b2437:1": "Critical",
+        "CLASSIFY:fc11c7e6-b306-4067-9607-9946300b2437": "Critical",
+        "EXTRACT:1a586406-cf66-4a2b-bc45-0129818754f7:0": "Critical",
+        "EXTRACT:1a586406-cf66-4a2b-bc45-0129818754f7:1": "Critical",
+        "CLASSIFY:1a586406-cf66-4a2b-bc45-0129818754f7": "Critical",
+        "EXTRACT:787783a3-7a8b-4e0c-946c-01ac2fca6c78:0": "Critical",
+        "EXTRACT:787783a3-7a8b-4e0c-946c-01ac2fca6c78:1": "Critical",
+        "CLASSIFY:787783a3-7a8b-4e0c-946c-01ac2fca6c78": "Critical"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-064",
+      "expected": "Escalate",
+      "actual": "Ready",
+      "passed": false,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.09871467500011022,
+      "failed_rule_severities": {
+        "R16": "Minor"
+      },
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-065",
+      "expected": "Ready",
+      "actual": "Ready",
+      "passed": true,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.09253247899982853,
+      "failed_rule_severities": {},
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-066",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Blocked",
+      "seconds_create_upload_process": 0.12606310400019538,
+      "failed_rule_severities": {
+        "R03": "Critical",
+        "R04": "Critical",
+        "R07": "Major"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-067",
+      "expected": "Ready",
+      "actual": "Ready",
+      "passed": true,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.1129091249999874,
+      "failed_rule_severities": {},
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-068",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Blocked",
+      "seconds_create_upload_process": 0.2923393380001471,
+      "failed_rule_severities": {
+        "R01": "Critical",
+        "R02": "Critical",
+        "R03": "Critical",
+        "R06": "Critical",
+        "R07": "Major",
+        "R08": "Major",
+        "R09": "Major",
+        "R13": "Major",
+        "R14": "Major",
+        "R15": "Major",
+        "EXTRACT:508da946-82c7-476e-baa7-54997311f056:0": "Critical",
+        "EXTRACT:508da946-82c7-476e-baa7-54997311f056:1": "Critical",
+        "CLASSIFY:508da946-82c7-476e-baa7-54997311f056": "Critical",
+        "EXTRACT:3a17f462-c3bf-40c4-a9e0-7d40013e4b2c:0": "Critical",
+        "EXTRACT:3a17f462-c3bf-40c4-a9e0-7d40013e4b2c:1": "Critical",
+        "CLASSIFY:3a17f462-c3bf-40c4-a9e0-7d40013e4b2c": "Critical",
+        "EXTRACT:d5b65e83-d003-4010-8714-85e15ed55899:0": "Critical",
+        "EXTRACT:d5b65e83-d003-4010-8714-85e15ed55899:1": "Critical",
+        "CLASSIFY:d5b65e83-d003-4010-8714-85e15ed55899": "Critical",
+        "EXTRACT:01812359-abce-4873-88be-b985f22a0db7:0": "Critical",
+        "EXTRACT:01812359-abce-4873-88be-b985f22a0db7:1": "Critical",
+        "CLASSIFY:01812359-abce-4873-88be-b985f22a0db7": "Critical"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-069",
+      "expected": "Ready",
+      "actual": "Ready",
+      "passed": true,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.11793397800011007,
+      "failed_rule_severities": {},
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-070",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Needs review",
+      "seconds_create_upload_process": 0.11757311199994547,
+      "failed_rule_severities": {
+        "R07": "Major"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-071",
+      "expected": "Ready",
+      "actual": "Ready",
+      "passed": true,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.1199935980000646,
+      "failed_rule_severities": {},
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-072",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Blocked",
+      "seconds_create_upload_process": 0.10048716799997237,
+      "failed_rule_severities": {
+        "R01": "Critical",
+        "R03": "Critical",
+        "R05": "Critical",
+        "R07": "Major",
+        "R08": "Major",
+        "R13": "Major"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-073",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Blocked",
+      "seconds_create_upload_process": 0.2769896879999578,
+      "failed_rule_severities": {
+        "R01": "Critical",
+        "R02": "Critical",
+        "R03": "Critical",
+        "R06": "Critical",
+        "R07": "Major",
+        "R08": "Major",
+        "R09": "Major",
+        "R13": "Major",
+        "R14": "Major",
+        "R15": "Major",
+        "EXTRACT:ae7fbfd0-18e6-4b53-adbf-d21084a31778:0": "Critical",
+        "EXTRACT:ae7fbfd0-18e6-4b53-adbf-d21084a31778:1": "Critical",
+        "CLASSIFY:ae7fbfd0-18e6-4b53-adbf-d21084a31778": "Critical",
+        "EXTRACT:a297c2b6-a72f-49a9-92cd-30a2e2017420:0": "Critical",
+        "EXTRACT:a297c2b6-a72f-49a9-92cd-30a2e2017420:1": "Critical",
+        "CLASSIFY:a297c2b6-a72f-49a9-92cd-30a2e2017420": "Critical",
+        "EXTRACT:eb0df2bb-0eb1-4d3c-815c-505550fc7344:0": "Critical",
+        "EXTRACT:eb0df2bb-0eb1-4d3c-815c-505550fc7344:1": "Critical",
+        "CLASSIFY:eb0df2bb-0eb1-4d3c-815c-505550fc7344": "Critical",
+        "EXTRACT:cad31ff3-68b6-4684-8d4f-286f3b1c4aa3:0": "Critical",
+        "EXTRACT:cad31ff3-68b6-4684-8d4f-286f3b1c4aa3:1": "Critical",
+        "CLASSIFY:cad31ff3-68b6-4684-8d4f-286f3b1c4aa3": "Critical"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-074",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Blocked",
+      "seconds_create_upload_process": 0.07359608299998399,
+      "failed_rule_severities": {
+        "R01": "Critical",
+        "R03": "Critical",
+        "R07": "Major",
+        "R08": "Major",
+        "R13": "Major"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-075",
+      "expected": "Ready",
+      "actual": "Ready",
+      "passed": true,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.09833703499998592,
+      "failed_rule_severities": {},
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-076",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Needs review",
+      "seconds_create_upload_process": 0.11343047199989087,
+      "failed_rule_severities": {
+        "R13": "Major"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-077",
+      "expected": "Ready",
+      "actual": "Ready",
+      "passed": true,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.10273203600013403,
+      "failed_rule_severities": {},
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-078",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Blocked",
+      "seconds_create_upload_process": 0.11044722700012244,
+      "failed_rule_severities": {
+        "R02": "Critical",
+        "R08": "Major",
+        "R09": "Major"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-079",
+      "expected": "Ready",
+      "actual": "Ready",
+      "passed": true,
+      "service_status": "Clean",
+      "seconds_create_upload_process": 0.11085387100001753,
+      "failed_rule_severities": {},
+      "before_confirm": 409,
+      "confirm": 200,
+      "after_confirm": 200,
+      "local_mock_ok": true,
+      "cost_usd": 0.0
+    },
+    {
+      "case": "pack-080",
+      "expected": "Escalate",
+      "actual": "Escalate",
+      "passed": true,
+      "service_status": "Blocked",
+      "seconds_create_upload_process": 0.11576017999982469,
+      "failed_rule_severities": {
+        "R02": "Critical",
+        "R08": "Major",
+        "R09": "Major"
+      },
+      "before_confirm": 409,
+      "confirm": 409,
+      "after_confirm": 409,
+      "local_mock_ok": false,
+      "cost_usd": 0.0
+    }
+  ],
+  "targeted_probes": [
+    {
+      "name": "non-PDF rejected without changing tracked shipment",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "truncated PDF with genuine header rejected",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "cross-owner get/audit blocked",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "stale confirmation rejected",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "guest cannot confirm another shipment",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "repeat export replays identical receipt once",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "reuse key for a different format rejected",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "fresh API app reopens committed export",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "new review invalidates confirmation and blocks old and new export",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ingress checksum mismatch rejected through export",
+      "passed": false,
+      "actual": false,
+      "expected": true,
+      "process_status": "Clean",
+      "confirm_http": 200,
+      "export_http": 200
+    },
+    {
+      "name": "SQLite integrity_check on completed acceptance suite",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    }
+  ]
+}

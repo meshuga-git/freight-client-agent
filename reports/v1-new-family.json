@@ -1,0 +1,6028 @@
+{
+  "schema_version": 1,
+  "source_sha256": {
+    "freight_agent/evaluation.py": "a6f3e00bdaee469fcf436d945491a7b5abe706f698a840cff2673e84d4194aa5",
+    "freight_agent/rules.py": "d6adf8c928e5c9c93e2bd15842cbb13a65f60bc985dbac2c14ca3ad37c0999f2",
+    "freight_agent/corpus.py": "9e135e106e92438de58c13153901dc0b7674a18a7c69611c9121946195b7c4b3",
+    "docpipe/pipeline.py": "5212c86ffafa207f44edc84f4c2cf792f2ab21348ea97a7b668997f41d7b0871"
+  },
+  "manifest_sha256": "508e0b2f6255eb5353f8424a05ae5242f3a289b11dfcf59be22392f31b36973f",
+  "git_sha": "uncommitted",
+  "timestamp": 1796141485.6905832,
+  "backend": "offline",
+  "split": "heldout",
+  "synthetic_only": true,
+  "pack_count": 80,
+  "document_count": 240,
+  "classification_accuracy": 0.8,
+  "classification_by_type": {
+    "bill_of_lading": {
+      "correct": 64,
+      "total": 80,
+      "accuracy": 0.8
+    },
+    "invoice": {
+      "correct": 64,
+      "total": 80,
+      "accuracy": 0.8
+    },
+    "packing_list": {
+      "correct": 64,
+      "total": 80,
+      "accuracy": 0.8
+    }
+  },
+  "extraction_by_field": {
+    "consignee": {
+      "correct": 192,
+      "total": 240,
+      "accuracy": 0.8
+    },
+    "package_count": {
+      "correct": 192,
+      "total": 240,
+      "accuracy": 0.8
+    },
+    "gross_weight_kg": {
+      "correct": 192,
+      "total": 240,
+      "accuracy": 0.8
+    },
+    "goods_description": {
+      "correct": 192,
+      "total": 240,
+      "accuracy": 0.8
+    },
+    "country_of_origin": {
+      "correct": 192,
+      "total": 240,
+      "accuracy": 0.8
+    },
+    "seal_number": {
+      "correct": 192,
+      "total": 240,
+      "accuracy": 0.8
+    },
+    "shipping_marks": {
+      "correct": 192,
+      "total": 240,
+      "accuracy": 0.8
+    },
+    "document_number": {
+      "correct": 128,
+      "total": 160,
+      "accuracy": 0.8
+    },
+    "on_board_date": {
+      "correct": 64,
+      "total": 80,
+      "accuracy": 0.8
+    },
+    "eta": {
+      "correct": 64,
+      "total": 80,
+      "accuracy": 0.8
+    },
+    "invoice_date": {
+      "correct": 64,
+      "total": 80,
+      "accuracy": 0.8
+    },
+    "total": {
+      "correct": 64,
+      "total": 80,
+      "accuracy": 0.8
+    },
+    "lines": {
+      "correct": 128,
+      "total": 160,
+      "accuracy": 0.8
+    },
+    "currency": {
+      "correct": 64,
+      "total": 80,
+      "accuracy": 0.8
+    }
+  },
+  "critical_field_accuracy": 0.8,
+  "critical_fields_total": 960,
+  "seeded_recall": 0.9,
+  "per_rule": {
+    "R01": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R02": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R03": {
+      "tp": 20,
+      "fp": 12,
+      "fn": 0,
+      "precision": 0.625,
+      "recall": 1.0
+    },
+    "R04": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R05": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R06": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R07": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R08": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R09": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R10": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R11": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R12": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "R13": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R14": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R15": {
+      "tp": 0,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "R16": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.8
+    }
+  },
+  "clean_pack_count": 40,
+  "false_alarm_rate": 0.2,
+  "straight_through_rate": 0.8,
+  "silent_critical_errors": 0,
+  "latency_seconds": {
+    "mean": 0.06891349247501352,
+    "max": 0.15080417699982718
+  },
+  "cost_usd": {
+    "sum": 0.0,
+    "max": 0.0
+  },
+  "packs": [
+    {
+      "id": "release-001",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.14930126500007646,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-002",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06654383300019617,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-003",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05368926999994983,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-004",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.053965887999993356,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-005",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05253273900007116,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-006",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.13731371299991224,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-007",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04798396700016383,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-008",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05073283100000481,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-009",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04922840700010056,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-010",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04661521200000607,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-011",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.10513259599997582,
+      "cost_usd": 0.0,
+      "failure_count": 34
+    },
+    {
+      "id": "release-012",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.049650658000018666,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-013",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04781898300007015,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-014",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.046619196000165175,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-015",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04684449100000165,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-016",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.10718752500019946,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-017",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04714584199996352,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-018",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04728696999995918,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-019",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04856442200002675,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-020",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04747119099988595,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-021",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.11157508299993424,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-022",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.056273450000162484,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-023",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.049793463000014526,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-024",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05027013600010832,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-025",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05843146999995952,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-026",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.11109494099991934,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-027",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.051972582999951555,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-028",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06660518300009244,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-029",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06759813600001507,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-030",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04770290300007218,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-031",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.12498046900009285,
+      "cost_usd": 0.0,
+      "failure_count": 34
+    },
+    {
+      "id": "release-032",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05632095999999365,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-033",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05019766899999922,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-034",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05918819499993333,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-035",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05649778099996183,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-036",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.119472690000066,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-037",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.053335375999949974,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-038",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.057976324000037494,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-039",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06617070200013586,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-040",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06969268100010595,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-041",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.11085543900003358,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-042",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05565568999986681,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-043",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05089752999992925,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-044",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05550251499994374,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-045",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05316044400001374,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-046",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.12600066300001345,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-047",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05613673800007746,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-048",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.0538676310000028,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-049",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.0681895559998793,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-050",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05359140899986414,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-051",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.15080417699982718,
+      "cost_usd": 0.0,
+      "failure_count": 34
+    },
+    {
+      "id": "release-052",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06016524399979062,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-053",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05120964999991884,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-054",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.062360969000110344,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-055",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05363291899993783,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-056",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.11162904800016804,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-057",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.051478785999961474,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-058",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.0655587609999202,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-059",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05602548499996374,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-060",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05208564000008664,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-061",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.10162608099994941,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-062",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.0575443620000442,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-063",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07023790499988536,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-064",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07227209200004836,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-065",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06372807400020974,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-066",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.10873315100002401,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-067",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06656023200002892,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-068",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.07129092799982573,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-069",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06801907299995946,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-070",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.06674671099995066,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-071",
+      "scan": true,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.13554404800015618,
+      "cost_usd": 0.0,
+      "failure_count": 34
+    },
+    {
+      "id": "release-072",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.04878920100009054,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-073",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.047411394000164364,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-074",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.05946986499998275,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-075",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06157085600011669,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-076",
+      "scan": true,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [
+        "R01",
+        "R02",
+        "R03",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.10311822299991036,
+      "cost_usd": 0.0,
+      "failure_count": 33
+    },
+    {
+      "id": "release-077",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.056980672999998205,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-078",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R03"
+      ],
+      "detected": [
+        "R03"
+      ],
+      "review_required": true,
+      "extraction_errors": [],
+      "latency_seconds": 0.04883874300003299,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-079",
+      "scan": false,
+      "adversarial": null,
+      "clean": false,
+      "seeded": [
+        "R16"
+      ],
+      "detected": [
+        "R16"
+      ],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.06482770200000232,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    },
+    {
+      "id": "release-080",
+      "scan": false,
+      "adversarial": null,
+      "clean": true,
+      "seeded": [],
+      "detected": [],
+      "review_required": false,
+      "extraction_errors": [],
+      "latency_seconds": 0.05418259600014608,
+      "cost_usd": 0.0,
+      "failure_count": 0
+    }
+  ],
+  "failures": [
+    {
+      "pack_id": "release-001",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 66",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 89,
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 305,
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ8220",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-937",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0001",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-03-17",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-03-21",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 66",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 89,
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 305,
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ8220",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-937",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0001",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-03-17",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 8140,
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX001",
+          "quantity": 37,
+          "unit_price": 220
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 66",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 89,
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 305,
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ8220",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-937",
+      "actual": null
+    },
+    {
+      "pack_id": "release-001",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX001",
+          "quantity": 37
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 83",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 92,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2188,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ1678",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-973",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0006",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-07-19",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-07-23",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 83",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 92,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2188,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ1678",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-973",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0006",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-07-19",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 4192,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX006",
+          "quantity": 16,
+          "unit_price": 262
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 83",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 94,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2188,
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ1678",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-973",
+      "actual": null
+    },
+    {
+      "pack_id": "release-006",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX006",
+          "quantity": 16
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 50",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 28,
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 933,
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ6640",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-487",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0011",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-09-13",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-09-17",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 50",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 28,
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 933,
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ6640",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-487",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0011",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-09-13",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 4347,
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX011",
+          "quantity": 21,
+          "unit_price": 207
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 50",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 28,
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 933,
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "EX0010",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-487",
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX011",
+          "quantity": 21
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-011",
+      "kind": "missed_seeded_rule",
+      "rule_id": "R16"
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 85",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 26,
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 3036,
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ1155",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-290",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0016",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-03-08",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-03-12",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 85",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 26,
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 3036,
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ1155",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-290",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0016",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-03-08",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 3288,
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX016",
+          "quantity": 12,
+          "unit_price": 274
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 85",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 26,
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 3036,
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ1155",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-290",
+      "actual": null
+    },
+    {
+      "pack_id": "release-016",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX016",
+          "quantity": 12
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 75",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 87,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 403,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ4693",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-298",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0021",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-08-16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-08-20",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 75",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 87,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 403,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ4693",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-298",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0021",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-08-16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 1640,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX021",
+          "quantity": 40,
+          "unit_price": 41
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 75",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 87,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 403,
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ4693",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-298",
+      "actual": null
+    },
+    {
+      "pack_id": "release-021",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX021",
+          "quantity": 40
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 40",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 88,
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ8185",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-895",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0026",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-06-23",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-06-27",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 40",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 88,
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ8185",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-895",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0026",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-06-23",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 1554,
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX026",
+          "quantity": 42,
+          "unit_price": 37
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 40",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 90,
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ8185",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-895",
+      "actual": null
+    },
+    {
+      "pack_id": "release-026",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX026",
+          "quantity": 42
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Oak Harbor Distribution 81",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 83,
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 3449,
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ2781",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-516",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0031",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-06-20",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-06-24",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Oak Harbor Distribution 81",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 83,
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 3449,
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ2781",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-516",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0031",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-06-20",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 2660,
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX031",
+          "quantity": 35,
+          "unit_price": 76
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Oak Harbor Distribution 81",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 83,
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 3449,
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "EX0030",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-516",
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX031",
+          "quantity": 35
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-031",
+      "kind": "missed_seeded_rule",
+      "rule_id": "R16"
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 80",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 16,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1659,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Wool blankets",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ1450",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-708",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0036",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-07-20",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-07-24",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 80",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 16,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1659,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Wool blankets",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ1450",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-708",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0036",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-07-20",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 7456,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX036",
+          "quantity": 32,
+          "unit_price": 233
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Cedar Point Distribution 80",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 16,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1659,
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Wool blankets",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ1450",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-708",
+      "actual": null
+    },
+    {
+      "pack_id": "release-036",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX036",
+          "quantity": 32
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 22",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 65,
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 761,
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ5721",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-224",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0041",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-10-11",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-10-15",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 22",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 65,
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 761,
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ5721",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-224",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0041",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-10-11",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 11655,
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX041",
+          "quantity": 45,
+          "unit_price": 259
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 22",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 65,
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 761,
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ5721",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-224",
+      "actual": null
+    },
+    {
+      "pack_id": "release-041",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX041",
+          "quantity": 45
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 22",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 42,
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2231,
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ3314",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-286",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0046",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-09-28",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-10-02",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 22",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 42,
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2231,
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ3314",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-286",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0046",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-09-28",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 2662,
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX046",
+          "quantity": 22,
+          "unit_price": 121
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 22",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 44,
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2231,
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ3314",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-286",
+      "actual": null
+    },
+    {
+      "pack_id": "release-046",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX046",
+          "quantity": 22
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 38,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1988,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ2796",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-923",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0051",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-08-31",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-09-04",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 38,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1988,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ2796",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-923",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0051",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-08-31",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 456,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX051",
+          "quantity": 8,
+          "unit_price": 57
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Silver Brook Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 38,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1988,
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Cotton towels",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "EX0050",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-923",
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX051",
+          "quantity": 8
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-051",
+      "kind": "missed_seeded_rule",
+      "rule_id": "R16"
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 11",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 34,
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2038,
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ8051",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-206",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0056",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-04-13",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-04-17",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 11",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 34,
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2038,
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ8051",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-206",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0056",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-04-13",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 1968,
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX056",
+          "quantity": 24,
+          "unit_price": 82
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Golden Valley Distribution 11",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 34,
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2038,
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ8051",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-206",
+      "actual": null
+    },
+    {
+      "pack_id": "release-056",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX056",
+          "quantity": 24
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Oak Harbor Distribution 42",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 94,
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2023,
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Copper pipe fittings",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ7215",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-312",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0061",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-09-01",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-09-05",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Oak Harbor Distribution 42",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 94,
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2023,
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Copper pipe fittings",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ7215",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-312",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0061",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-09-01",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 2832,
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX061",
+          "quantity": 16,
+          "unit_price": 177
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Oak Harbor Distribution 42",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 94,
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2023,
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Copper pipe fittings",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ7215",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-312",
+      "actual": null
+    },
+    {
+      "pack_id": "release-061",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX061",
+          "quantity": 16
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Stone Ridge Distribution 41",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 14,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ3326",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-116",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0066",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-03-24",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-03-28",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Stone Ridge Distribution 41",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 14,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ3326",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-116",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0066",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-03-24",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 1443,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX066",
+          "quantity": 13,
+          "unit_price": 111
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Stone Ridge Distribution 41",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 16,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 2930,
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Paper notebooks",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ3326",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-116",
+      "actual": null
+    },
+    {
+      "pack_id": "release-066",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX066",
+          "quantity": 13
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 60,
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1972,
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ4803",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-859",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0071",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-06-04",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-06-08",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 60,
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1972,
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ4803",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-859",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0071",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-06-04",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 1302,
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX071",
+          "quantity": 7,
+          "unit_price": 186
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 16",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 60,
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 1972,
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Plastic storage bins",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "EX0070",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-859",
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX071",
+          "quantity": 7
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-071",
+      "kind": "missed_seeded_rule",
+      "rule_id": "R16"
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "classification",
+      "file": "bill_of_lading.pdf",
+      "page": 1,
+      "expected": "bill_of_lading",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 35",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "package_count",
+      "expected": 81,
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "gross_weight_kg",
+      "expected": 239,
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "goods_description",
+      "expected": "Wool blankets",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "seal_number",
+      "expected": "FZ2582",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-591",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "document_number",
+      "expected": "T-0076",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "on_board_date",
+      "expected": "2026-07-08",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "bill_of_lading.pdf",
+      "field": "eta",
+      "expected": "2026-07-12",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "classification",
+      "file": "invoice.pdf",
+      "page": 1,
+      "expected": "invoice",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 35",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "package_count",
+      "expected": 81,
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "gross_weight_kg",
+      "expected": 239,
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "goods_description",
+      "expected": "Wool blankets",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "seal_number",
+      "expected": "FZ2582",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-591",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "document_number",
+      "expected": "I-0076",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "invoice_date",
+      "expected": "2026-07-08",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "total",
+      "expected": 1032,
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX076",
+          "quantity": 8,
+          "unit_price": 129
+        }
+      ],
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "invoice.pdf",
+      "field": "currency",
+      "expected": "USD",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "classification",
+      "file": "packing_list.pdf",
+      "page": 1,
+      "expected": "packing_list",
+      "actual": "unknown"
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "consignee",
+      "expected": "Clear Water Distribution 35",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "package_count",
+      "expected": 81,
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "gross_weight_kg",
+      "expected": 239,
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "goods_description",
+      "expected": "Wool blankets",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "country_of_origin",
+      "expected": "US",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "seal_number",
+      "expected": "FZ2582",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "shipping_marks",
+      "expected": "CR-591",
+      "actual": null
+    },
+    {
+      "pack_id": "release-076",
+      "kind": "field",
+      "file": "packing_list.pdf",
+      "field": "lines",
+      "expected": [
+        {
+          "sku": "MX076",
+          "quantity": 8
+        }
+      ],
+      "actual": null
+    }
+  ],
+  "limitations": [
+    "Offline backend is a deterministic template demonstration, not an LLM; scans must fail closed.",
+    "Rule precision is a seeded-error proxy: collateral mismatches and missing-field flags count as false positives unless explicitly seeded.",
+    "Silent critical errors count wrong/missing critical fields in packs that were not routed to review, not independently verified semantic confidence.",
+    "Clean means no seeded validation mismatch; degraded or adversarial clean packs remain in false-alarm denominators.",
+    "Human manual baseline and reviewer time have not been measured; no time-saving claim.",
+    "Held-out split was inspected, then reused after a domain applicability correction to date rules; this is a regression split, not an untouched benchmark. No external data or legal classification accuracy is established."
+  ]
+}

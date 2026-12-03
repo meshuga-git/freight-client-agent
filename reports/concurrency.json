@@ -1,0 +1,361 @@
+{
+  "tasks": 50,
+  "concurrency": 50,
+  "scope": "Full local SQLite/files/offline ingest-render-extract-validate; transactions serialize processing, not production throughput",
+  "elapsed_seconds": 5.105773523000153,
+  "completed": 50,
+  "unique_ids": 50,
+  "external_calls": 0,
+  "results": [
+    {
+      "id": "3b559a44-f867-4869-b99f-7a6fac2c79ce",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.886785126999939,
+      "cost": 0.0
+    },
+    {
+      "id": "8fc5caa2-21f2-4b82-b33a-13831731318d",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 0.8117479369998364,
+      "cost": 0.0
+    },
+    {
+      "id": "03eb1cbb-105f-4a1f-a952-ec01619229e0",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.025049570999954,
+      "cost": 0.0
+    },
+    {
+      "id": "9ff51271-9e21-41a8-b4ea-09a4adf2fd0f",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.669672723000076,
+      "cost": 0.0
+    },
+    {
+      "id": "edde44d5-cc7c-4d41-9cea-b32fea6bda43",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.1580531649999557,
+      "cost": 0.0
+    },
+    {
+      "id": "368db348-4f20-4ee1-be44-361f2d17df3f",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 0.4942457449999438,
+      "cost": 0.0
+    },
+    {
+      "id": "1375dda9-4e0b-4890-b9c6-35daa338e4d5",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.6028304520000347,
+      "cost": 0.0
+    },
+    {
+      "id": "506b486a-aee9-4311-af74-961e48726f1c",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.8569665519999035,
+      "cost": 0.0
+    },
+    {
+      "id": "850cdedd-a712-4ac3-9369-7115fd0fc99a",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.2262748180000926,
+      "cost": 0.0
+    },
+    {
+      "id": "6f4d8981-41de-411b-b03a-ed2591a320d2",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 0.7261805319999439,
+      "cost": 0.0
+    },
+    {
+      "id": "70ca4dfc-d389-420c-a0ca-434e6ab081f7",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.9475529139999708,
+      "cost": 0.0
+    },
+    {
+      "id": "d07f776c-47f0-4daf-be3d-6cef476a3370",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.254076355000052,
+      "cost": 0.0
+    },
+    {
+      "id": "25d0825e-2892-4e30-b2a4-b8a5ab510f69",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.0289451280000321,
+      "cost": 0.0
+    },
+    {
+      "id": "f82669e3-3008-42de-9b00-c98620031255",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.6513014569998177,
+      "cost": 0.0
+    },
+    {
+      "id": "96cbb1a3-837d-4893-9819-0c6acadd0fe7",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.2919405290001578,
+      "cost": 0.0
+    },
+    {
+      "id": "f652fac3-99f7-4d39-ad44-c9f1357d1ea3",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.9373019560000557,
+      "cost": 0.0
+    },
+    {
+      "id": "4a1edb9e-faac-4e6a-ae81-443851b786eb",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.4989440150000064,
+      "cost": 0.0
+    },
+    {
+      "id": "3e922cf7-f94a-4bd1-97f1-abe23fe58629",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 0.3877772860000732,
+      "cost": 0.0
+    },
+    {
+      "id": "c8045746-0368-40bf-9b37-a424aa36ac6d",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.614575850999927,
+      "cost": 0.0
+    },
+    {
+      "id": "574a111e-7290-4dfd-90c9-6121247f36c8",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.4103013210001336,
+      "cost": 0.0
+    },
+    {
+      "id": "7cb4555c-c701-4b78-8bdb-de2003ba5613",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.349041556999964,
+      "cost": 0.0
+    },
+    {
+      "id": "773cc3e9-a62e-447e-857a-8f6013a028a0",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.6497470280000925,
+      "cost": 0.0
+    },
+    {
+      "id": "1a346232-2c0b-46fc-9962-50b4b78734e1",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 0.6199078650001866,
+      "cost": 0.0
+    },
+    {
+      "id": "fd5d3640-b3c8-4116-8b1a-de3dc420b225",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.437686807000091,
+      "cost": 0.0
+    },
+    {
+      "id": "6c8711e6-58a5-4190-9d87-77c760ca8e8b",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.5301920859999427,
+      "cost": 0.0
+    },
+    {
+      "id": "be1c61b2-2040-4b25-b101-880956bb5a91",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 0.5269181090000075,
+      "cost": 0.0
+    },
+    {
+      "id": "ce7c54d9-9b76-43bb-9a1e-fffc6077e078",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.4339683180000975,
+      "cost": 0.0
+    },
+    {
+      "id": "b072e3fd-ccaa-47ed-9894-3b3b757d005d",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 5.049428799999987,
+      "cost": 0.0
+    },
+    {
+      "id": "de8b0034-f6ac-4559-b8dc-7277dea14937",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.2145172769999135,
+      "cost": 0.0
+    },
+    {
+      "id": "854464c5-dfd6-4564-9592-d0074019738d",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.2133370770000056,
+      "cost": 0.0
+    },
+    {
+      "id": "644ffefa-dc48-46a2-ae99-de7062773b96",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.7081929500000115,
+      "cost": 0.0
+    },
+    {
+      "id": "3c565256-fb7f-44b9-8ae0-188408481f2b",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 2.0044182359999922,
+      "cost": 0.0
+    },
+    {
+      "id": "e9afd330-edcd-48fb-b784-bf95da8f8c48",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.3112280279999595,
+      "cost": 0.0
+    },
+    {
+      "id": "b543c0b9-f191-4b4c-a9db-2bd5e6485be9",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.111199494999937,
+      "cost": 0.0
+    },
+    {
+      "id": "dc443b2d-08b2-45f2-b8ba-4103de986c39",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.329100927000127,
+      "cost": 0.0
+    },
+    {
+      "id": "af5ca893-44c9-4ac5-8f1d-4671deaca9b8",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.037395077000156,
+      "cost": 0.0
+    },
+    {
+      "id": "4aaf1ad0-9c2e-4d98-8661-047be710a75d",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.8169375790000686,
+      "cost": 0.0
+    },
+    {
+      "id": "6f7670de-c228-4a45-a7a5-3bf03051ab53",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.6782024970000293,
+      "cost": 0.0
+    },
+    {
+      "id": "e972b92b-5057-419a-961f-dfec79571d46",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.8080756909998854,
+      "cost": 0.0
+    },
+    {
+      "id": "3706cd17-2f91-4526-986d-951e192f2f7a",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 0.2823416680000719,
+      "cost": 0.0
+    },
+    {
+      "id": "a7631d9f-70c1-4ff0-967c-7a2f524de17f",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.711262435000208,
+      "cost": 0.0
+    },
+    {
+      "id": "7575a5f9-edbb-423f-9d3a-c021c219f8a0",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.491723995000029,
+      "cost": 0.0
+    },
+    {
+      "id": "c8b8e6a4-2077-4227-b19b-378fb9ddd9d8",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.392407823000212,
+      "cost": 0.0
+    },
+    {
+      "id": "e4eb688b-2ed1-4661-abf2-ff7c5ae2f7fa",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.12834385300016,
+      "cost": 0.0
+    },
+    {
+      "id": "1db2e678-164c-439b-ad40-994dc48d8fef",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.0629021209999792,
+      "cost": 0.0
+    },
+    {
+      "id": "e9123ce1-17c7-4d5a-95e1-f4a93f70ff01",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.7171525690000635,
+      "cost": 0.0
+    },
+    {
+      "id": "cc43468d-4198-487a-8413-be8b24f98028",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 1.8866434149999805,
+      "cost": 0.0
+    },
+    {
+      "id": "591b0820-ed6d-4383-969c-8905fc06c05a",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 0.8420689649999531,
+      "cost": 0.0
+    },
+    {
+      "id": "5f6974dc-4eac-4fe9-9ac4-1f9193fdc146",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 4.894149107999965,
+      "cost": 0.0
+    },
+    {
+      "id": "83391033-7390-4533-a846-1c83c0cb7397",
+      "processed": true,
+      "status": "Clean",
+      "seconds": 3.463605206000011,
+      "cost": 0.0
+    }
+  ]
+}

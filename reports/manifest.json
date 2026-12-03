@@ -1,0 +1,1607 @@
+{
+  "version": 1,
+  "seed": 731952,
+  "synthetic_only": true,
+  "packs": [
+    {
+      "id": "release-001",
+      "split": "heldout",
+      "clean": true,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-001",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-002",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-002",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-003",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-003",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-004",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-004",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-005",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-005",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-006",
+      "split": "heldout",
+      "clean": false,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-006",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-007",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-007",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-008",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-008",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-009",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-009",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-010",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-010",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-011",
+      "split": "heldout",
+      "clean": false,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-011",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-012",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-012",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-013",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-013",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-014",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-014",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-015",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-015",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-016",
+      "split": "heldout",
+      "clean": true,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-016",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-017",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-017",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-018",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-018",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-019",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-019",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-020",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-020",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-021",
+      "split": "heldout",
+      "clean": true,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-021",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-022",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-022",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-023",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-023",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-024",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-024",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-025",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-025",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-026",
+      "split": "heldout",
+      "clean": false,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-026",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-027",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-027",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-028",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-028",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-029",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-029",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-030",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-030",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-031",
+      "split": "heldout",
+      "clean": false,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-031",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-032",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-032",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-033",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-033",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-034",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-034",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-035",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-035",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-036",
+      "split": "heldout",
+      "clean": true,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-036",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-037",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-037",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-038",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-038",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-039",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-039",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-040",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-040",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-041",
+      "split": "heldout",
+      "clean": true,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-041",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-042",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-042",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-043",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-043",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-044",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-044",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-045",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-045",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-046",
+      "split": "heldout",
+      "clean": false,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-046",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-047",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-047",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-048",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-048",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-049",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-049",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-050",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-050",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-051",
+      "split": "heldout",
+      "clean": false,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-051",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-052",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-052",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-053",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-053",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-054",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-054",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-055",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-055",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-056",
+      "split": "heldout",
+      "clean": true,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-056",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-057",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-057",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-058",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-058",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-059",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-059",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-060",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-060",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-061",
+      "split": "heldout",
+      "clean": true,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-061",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-062",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-062",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-063",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-063",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-064",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-064",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-065",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-065",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-066",
+      "split": "heldout",
+      "clean": false,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-066",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-067",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-067",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-068",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-068",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-069",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-069",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-070",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-070",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-071",
+      "split": "heldout",
+      "clean": false,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-071",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-072",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-072",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-073",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-073",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-074",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-074",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-075",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-075",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-076",
+      "split": "heldout",
+      "clean": true,
+      "scan": true,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-076",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-077",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-077",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-078",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-078",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-079",
+      "split": "heldout",
+      "clean": false,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-079",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    },
+    {
+      "id": "release-080",
+      "split": "heldout",
+      "clean": true,
+      "scan": false,
+      "adversarial": null,
+      "shipment": {
+        "id": "release-080",
+        "mode": "road",
+        "direction": "domestic",
+        "destination": "US",
+        "incoterm": "FCA",
+        "containerized": false
+      },
+      "files": [
+        "bill_of_lading.pdf",
+        "invoice.pdf",
+        "packing_list.pdf"
+      ]
+    }
+  ]
+}

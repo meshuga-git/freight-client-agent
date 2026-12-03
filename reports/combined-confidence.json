@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "classification": {
+      "all": {
+        "correct": 600,
+        "total": 600,
+        "accuracy": 1.0,
+        "pack_bootstrap_lower_95": 1.0
+      },
+      "text_or_adversarial": {
+        "correct": 480,
+        "total": 480,
+        "accuracy": 1.0,
+        "pack_bootstrap_lower_95": 1.0
+      },
+      "scan": {
+        "correct": 120,
+        "total": 120,
+        "accuracy": 1.0,
+        "pack_bootstrap_lower_95": 1.0
+      }
+    },
+    "critical": {
+      "all": {
+        "correct": 2264,
+        "total": 2400,
+        "accuracy": 0.9433333333333334,
+        "pack_bootstrap_lower_95": 0.9175
+      },
+      "text_or_adversarial": {
+        "correct": 1920,
+        "total": 1920,
+        "accuracy": 1.0,
+        "pack_bootstrap_lower_95": 1.0
+      },
+      "scan": {
+        "correct": 344,
+        "total": 480,
+        "accuracy": 0.7166666666666667,
+        "pack_bootstrap_lower_95": 0.6083333333333333
+      }
+    },
+    "fields": {
+      "all": {
+        "correct": 5650,
+        "total": 6000,
+        "accuracy": 0.9416666666666667,
+        "pack_bootstrap_lower_95": 0.9165
+      },
+      "text_or_adversarial": {
+        "correct": 4800,
+        "total": 4800,
+        "accuracy": 1.0,
+        "pack_bootstrap_lower_95": 1.0
+      },
+      "scan": {
+        "correct": 850,
+        "total": 1200,
+        "accuracy": 0.7083333333333334,
+        "pack_bootstrap_lower_95": 0.6041666666666666
+      }
+    }
+  },
+  "routing_lower_95_iid": 0.985132960768728,
+  "note": "Uncertainty is conditional on these synthetic pack families; it does not bound production accuracy. Bootstrap is degenerate for perfect synthetic scores."
+}
